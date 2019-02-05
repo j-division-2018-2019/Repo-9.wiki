@@ -20,11 +20,11 @@ EVEN SEMESTER
 
 Ms.SUSHMA
 
-1.Need statement:"sorting machine"
+1.Need statement: "sorting machine"
 
-2.Team:Batch no.J-9
+2.Team: Batch no.J-9
 
-3.Client:Ms.Sushma
+3.Client: Ms.Sushma
 
-4.User:grocery 
+4.User: Grocery 
 
