@@ -1,5 +1,4 @@
  ### INTRODUCTION
 
-Now a days with increased safety for employees,a faster rate of production,lower costs and better quality products,thereare many reasons to invest in robotic sorting machine.Their ability to sort and count goods of any shape and size mean they can easily fit into any production process and add significant benefits
-
+Due to the increase in demand of the manufacturing and marketing,it is required to fulfill the needs of fast manufacturing which is very difficult only by human workers alone.So the automated machines help us in these cases.With this need we have come up with the sorting machine which sorts the materials or things based on colour and shape.This machine makes human work much more easier and faster. 
    
