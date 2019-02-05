@@ -1,1 +1,30 @@
-welcome
+# COURSE PROJECT ON "SORTING MACHINE"
+
+**BY TEAM NO.9 OF SECTION-J**
+
+EVEN SEMESTER
+
+
+**MEMBERS IN THE TEAM**
+
+1.NAMRATA K
+
+2.MALTESH R. KULKARNI
+
+3.NAVYA S. ARUNDEKAR
+
+4.JAGADISH S. KOTAMBARI
+
+
+**UNDER THE GUIDANCE OF**
+
+Ms.SUSHMA
+
+1.Need statement:"sorting machine"
+
+2.Team:Batch no.J-9
+
+3.Client:Ms.Sushma
+
+4.User:grocery 
+
