@@ -20,7 +20,7 @@ EVEN SEMESTER
 
 Ms.SUSHMA
 
-1.Need statement: "sorting machine"
+1.Need statement: "Biscuit Sorting Machine"
 
 2.Team: Batch no.J-9
 
