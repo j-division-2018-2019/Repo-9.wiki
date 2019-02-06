@@ -13,10 +13,9 @@ This machine separates the materials based on shape.
 
 
 
-
 2.Sorting materials based on colour.
 
-https://www.youtube.com/watch?v=NEvU92NzM1g
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXm146BluVyg2tvBBFY8PhJleeHQy8ps63DUvDIS3bezoGI9CQ
 
 This machine separates the materials based on colour.
 
