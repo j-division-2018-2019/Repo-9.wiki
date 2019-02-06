@@ -1,7 +1,7 @@
-Sl.no|Electronics|Mechanical
+SL.NO.|ELECTRONICS|MECANICAL
 -|-|-
 1.|Battery|Nuts and Bolts
-2.|servo motor|cables
-3.|arduino|conveyor belt
-4.|sensors|acrylic sheet
+2.|Servo motor|Cables
+3.|Arduino|Conveyor Belt
+4.|Sensors|Acrylic Sheet
 5.|DC motor| 
