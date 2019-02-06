@@ -16,8 +16,11 @@ SL.NO|QUESTIONS|ANSWERS
 1.|The sorting machine should sort based on shape or size?|Shape
 2.|Based on which shapes should it sort?|Biscuits
 3.|Should the machine count the number of items?|No
-4.|Whether the sorting machine should be automatic or manual?|Automatic
+4.|Whether the sorting machine should be automatic or manual?|Manual
 5.|Should it separate single biscuits or packed packets?|Both 
+
+
+**THE QUESTIONS WHICH COME UNDER CONSTRAINTS**
 
 
 
