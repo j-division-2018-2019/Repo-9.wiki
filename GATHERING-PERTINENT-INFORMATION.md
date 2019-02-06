@@ -7,7 +7,7 @@ Due to the increase in demand of the manufacturing and marketing,it is required 
 1.Sorting materials by shape.
 
  
-https://www.youtube.com/watch?v=BmNUY8BFvRY
+
 
 This machine separates the materials based on shape.
 
@@ -23,12 +23,20 @@ This machine separates the materials based on colour.
 
 ### DIY PROJECTS
 
-* Sorting the materials based on shape using conveyor belt.
+* Sorting gems
 
-* Sorting the materials based on shape using robotic arm.
+https://www.youtube.com/watch?v=4DbrWAGDADs
+
+* Sorting the materials by shape.
+
+https://www.youtube.com/watch?v=BmNUY8BFvRY
+
 
 ### References
+
 https://www.youtube.com/watch?v=F_4-iwNcRfU
+
+
 https://www.youtube.com/watch?v=JRi2up-Y-zI
  
 
