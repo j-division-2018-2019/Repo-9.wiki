@@ -27,6 +27,9 @@ This machine separates the materials based on colour.
 
 * Sorting the materials based on shape using robotic arm.
 
+### References
+https://www.youtube.com/watch?v=F_4-iwNcRfU
+https://www.youtube.com/watch?v=JRi2up-Y-zI
  
 
 
