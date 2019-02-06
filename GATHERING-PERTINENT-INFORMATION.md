@@ -23,7 +23,9 @@ This machine separates the materials based on colour.
 
 ### DIY PROJECTS
 
-1.Sorting the materials based on shape using conveyor belt.
+* Sorting the materials based on shape using conveyor belt.
+
+* Sorting the materials based on shape using robotic arm.
 
  
 
