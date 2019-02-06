@@ -1,5 +1,7 @@
 **THE QUESTIONS WHICH COME UNDER OBJECTIVES**
 
+
+
 SL.NO.|QUESTIONS|ANSWERS
 -|-|-
 1.|What all types of biscuits should it sort?|Round,rectangle,biscuit packets
@@ -11,6 +13,8 @@ SL.NO.|QUESTIONS|ANSWERS
 
 **THE QUESTIONS WHICH COME UNDER FUNCTIONS**
 
+
+
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|The sorting machine should sort based on shape or size?|Shape
@@ -20,7 +24,18 @@ SL.NO|QUESTIONS|ANSWERS
 5.|Should it separate single biscuits or packed packets?|Both 
 
 
+
 **THE QUESTIONS WHICH COME UNDER CONSTRAINTS**
+
+
+SL.NO|QUESTIONS|ANSWERS
+-|-|-
+1.|What should be the weight of the bundle?|Maximum of one pack of biscuits
+2.|What should be the price of the machine?|
+3.|What should be the size of the machine?|No specifications as such
+4.|Whether the machine should have trolley or not?|No
+
+
 
 
 
