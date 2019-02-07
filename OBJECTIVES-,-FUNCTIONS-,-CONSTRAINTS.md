@@ -49,12 +49,10 @@ Based on the information gathered through interaction with client,initial survey
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|The sorting machine should sort based on shape or size?|Shape
-2.|Based on which shapes should it sort?|Biscuits
-3.|Should the machine count the number of items?|No
-4.|Whether the sorting machine should be automatic or manual?|Manual
-5.|Should it separate single biscuits or packed packets?|Both 
-6.
+1.|Do you want the machine to pick the biscuits on its own from the lot?|No
+2.|Should the machine count the number of items sorted?|No
+3.|What should be the price of the machine?|Affordable
+4.|Whether the machine be automatic or semi-automatic?|Semi-automatic
 
 
 
@@ -63,10 +61,11 @@ SL.NO|QUESTIONS|ANSWERS
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|What should be the weight of the bundle?|Maximum of one pack of biscuits
-2.|What should be the price of the machine?|
-3.|What should be the size of the machine?|No specifications as such
-4.|Whether the machine should have trolley or not?|No
+1.|What should be the dimensions of the machine?|
+2.|Should the user be asked whether the input material is single or bundle?|Yes
+3.|What is the max load?|
+4.|Do you want the machine to be fixed or movable?|Fixed
+5.|What should be the working hours of the machine?|
 
 **IDENTIFY CONSTRAINTS**:-
 
