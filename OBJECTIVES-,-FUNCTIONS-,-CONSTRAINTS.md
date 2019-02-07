@@ -1,4 +1,4 @@
-**THE QUESTIONS WHICH COME UNDER OBJECTIVES**
+**OBJECTIVES**
 
 
 
@@ -11,7 +11,7 @@ SL.NO.|QUESTIONS|ANSWERS
 5.| Open biscuits should be fed in single or in bundle?|Single
 6.|Should the user be asked whether the biscuit is single/bundle or it should sense on its own?|The user should be asked
 
-**THE QUESTIONS WHICH COME UNDER FUNCTIONS**
+**FUNCTIONS**
 
 
 
@@ -25,7 +25,7 @@ SL.NO|QUESTIONS|ANSWERS
 
 
 
-**THE QUESTIONS WHICH COME UNDER CONSTRAINTS**
+**CONSTRAINTS**
 
 
 SL.NO|QUESTIONS|ANSWERS
