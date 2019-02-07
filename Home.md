@@ -18,7 +18,7 @@ EVEN SEMESTER
 
 **UNDER THE GUIDANCE OF**
 
-Ms.SUSHMA
+Ms.SUSHMA V.
 
 1.Need statement: "Biscuit Sorting Machine"
 
