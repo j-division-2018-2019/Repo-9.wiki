@@ -11,15 +11,18 @@ Sl.No.|ELECTRONICS|MECANICAL
 
 # Description of Components
 
-### Batteries
-Batteries generate electrical energy. Batteries are fed into the Optisort on a conveyor belt, where each one is photographed by the machine's camera. Each image is then compared to a database of existing shots of different types of batteries, until a match is made. 
+### Battery
+The battery is the main source of electric energy which helps in all operations in our projects.  
 
 ### Nuts and Bolts
 Their primary function is to hold things or components together.
 It provides mechanical support.
 
 ### Servo motors
-Servo motor. They are also used in precise positioning and robotics.
+
+Servo motor is used to adjust the angle.
+
+In our project it is used to put the objects in different places by different angles. 
 
 ### Cables
 They are used to connect Arduino Uno , Arduino Mega or any board with the USB female A port of a computer.
