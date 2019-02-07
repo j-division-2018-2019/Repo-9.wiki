@@ -4,11 +4,12 @@
 
 SL.NO.|QUESTIONS|ANSWERS
 -|-|-
-1.|What all types of biscuits should it sort?|Round,rectangle,biscuit packets
-2.|Where will this sorting machine be used?|Grocery
-3.|Who will use it?|Worker
-4.|Should the machine be portable?|Yes
-5.| Open biscuits should be fed in single or in bundle?|Single
+1.|Which type of machine do you want?
+2.|What you want the machine to sort?
+3.|Should it sort based on weight or shape?
+4.|What are the different shapes you want the machine to sort?
+5.| Which age group of people will use the machine?
+6.The machine should be portable or not?
 
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
