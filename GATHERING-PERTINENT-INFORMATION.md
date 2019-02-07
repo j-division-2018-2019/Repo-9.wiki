@@ -28,6 +28,10 @@ This machine separates the materials based on colour.
 
 * Sorting gems[2]
 
+This machine sorts based on colour.
+
+Here it sorts the gems based on different colours.
+
 
 * Sorting the materials by shape.[3]
 
