@@ -9,7 +9,7 @@ SL.NO.|QUESTIONS|ANSWERS
 3.|Who will use it?|Worker
 4.|Should the machine be portable?|Yes
 5.| Open biscuits should be fed in single or in bundle?|Single
-6.|Should the user be asked whether the biscuit is single/bundle or it should sense on its own?|The user should be asked
+
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
 
@@ -52,6 +52,7 @@ SL.NO|QUESTIONS|ANSWERS
 3.|Should the machine count the number of items?|No
 4.|Whether the sorting machine should be automatic or manual?|Manual
 5.|Should it separate single biscuits or packed packets?|Both 
+6.
 
 
 
