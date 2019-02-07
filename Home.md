@@ -26,5 +26,5 @@ Ms.SUSHMA
 
 3.Client: Ms.Sushma
 
-4.User: Grocery 
+4.User: Grocery Shop Owner
 
