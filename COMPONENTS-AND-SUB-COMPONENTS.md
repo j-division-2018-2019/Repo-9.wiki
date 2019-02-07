@@ -14,34 +14,34 @@ Sl.No.|ELECTRONICS|MECANICAL
 ### Battery
 The battery is the main source of electric energy which helps in all operations in our projects.  
 
-![](https://cdn.shopify.com/s/files/1/1891/7003/products/ZOLL_batteries_530x@2x.png?v=1491597340)
+![](https://camo.githubusercontent.com/42a86af1acf511b7bb9b55ffe9bf11884bab6dbf/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e643947635149474153675636724662524879675155512d4e487753436a494a6e372d6b537831706e6d56527669743764515434516d65)
 
 ### Nuts and Bolts
 Their primary function is to hold things or components together.
 It provides mechanical support.
 
-![](http://www.boatus.com/Assets/www.boatus.com/magazines/boatus/2013/4AugSep/img/diy-02.jpg)
+![](https://camo.githubusercontent.com/4352c8e4f5bca9cef429648a7873dc08b84af174/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e64394763537977705638516e367045696642444b46634e5878587364636551422d62796f6c4d726532414c712d674f6146726a6d5447)
 
 ### Servo motors
 Servo motor is used to adjust the angle.
 In our project it is used to put the objects in different places by different angles. 
 
-![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
+![](https://camo.githubusercontent.com/40b0d139c28dbc10557b94f3c1dd24c3205d6dd7/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476352313066794b324a68334f364a596d74696a672d6d7967436666686967714a392d66454b53646732625878314b6c71453077)
 
 ### Cables
 They are used to connect Arduino Uno , Arduino Mega or any board with the USB female A port of a computer.
 
-![](https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/image/AppleInc/aos/published/images/H/LL/HLL52/HLL52?wid=572&hei=572&fmt=jpeg&qlt=95&op_usm=0.5,0.5&.v=1503524066198)
+![](https://camo.githubusercontent.com/70f02489aecf805423034f9bb1f5a72ad61575a2/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476354307a61557645596e4678762d4d72666c32525155373667494e4e61535966613732596c5a74547744703472704734756b4b)
 
 ### Arduino
 Used to write and upload computer code to the physical board. It contains everything needed to support the micro=controller, simply connect it to a computer with a USB cable or power it with AC to DC adapter or battery to get started. 
 
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
+![](https://camo.githubusercontent.com/d4c80354949731c6213bc56b67f538e4186e510e/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476354306c5451624a4178566b5f334c4541616d4e752d46675479596b5a4379524a45696b44747a2d6c59484d5f74764231356d5477)
 
 ### Conveyor belt
 Belt conveyor technology is also used in conveyor transport.It is used to transport the materials for further sorting.
 
-![](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg)
+![](https://stemeducationworks.com/wp-content/uploads/2018/06/DSC_0347-100x100.jpg)
 
 ### Sensors                                       
 
@@ -51,8 +51,7 @@ These sense the object if any.
 
 These pass infrared rays to detect the object.
 
-![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
-
+![](https://n2.sdlcdn.com/imgs/e/7/o/Ifuture-Technology-IR-Sensor-SDL930797868-1-74c3b.jpg)
 
 ### Acrylic Sheet
 Acrylic sheet, because of its impact and corrosion resistance, is an ideal choice for robotic arm and the covering of the machine. 
