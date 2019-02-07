@@ -41,7 +41,7 @@ Used to write and upload computer code to the physical board. It contains everyt
 ### Conveyor belt
 Belt conveyor technology is also used in conveyor transport.It is used to transport the materials for further sorting.
 
-![](https://stemeducationworks.com/wp-content/uploads/2018/06/DSC_0347-100x100.jpg)
+![](https://photos.gograph.com/thumbs/CSP/CSP993/new-conveyor-isolated-on-white-drawing_k15147010.jpg)
 
 ### Sensors                                       
 
@@ -51,14 +51,14 @@ These sense the object if any.
 
 These pass infrared rays to detect the object.
 
-![](https://n2.sdlcdn.com/imgs/e/7/o/Ifuture-Technology-IR-Sensor-SDL930797868-1-74c3b.jpg)
+![](http://www.marvinsafe.com/wp-content/uploads/197-best-diy-arduino-ponents-images-on-pinterest-ir-sensor-arduino-150x150.jpg)
 
 ### Acrylic Sheet
 Acrylic sheet, because of its impact and corrosion resistance, is an ideal choice for robotic arm and the covering of the machine. 
 
-![](https://ae01.alicdn.com/kf/HTB1V1BIQVXXXXbqXXXXq6xXFXXXm/100-200-2-3mm-colored-acrylic-sheet-plexiglass-plate-DIY-toy-accessories-technology-model-parts.jpg_640x640.jpg)
+![](http://media.gettyimages.com/vectors/acrylic-vector-empty-plastic-holder-for-business-card-vector-id626246320?s=170x170)
 
 ### 30 RPM DC Motor
 DC Motors are used for portable power tools and appliances. 30 rpm 12V DC geared motors are used for robotics applications.They are used in conveyor belt,to move it clockwise or anticlockwise.
 
-![](https://images-na.ssl-images-amazon.com/images/I/419viMKXWyL._SX425_.jpg)
+![](https://media.istockphoto.com/photos/small-dc-motor-gear-on-isolated-white-backgroud-picture-id671415866?s=170x170)
