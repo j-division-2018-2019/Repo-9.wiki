@@ -9,7 +9,7 @@ SL.NO.|QUESTIONS|ANSWERS
 3.|Should it sort based on weight or shape?
 4.|What are the different shapes you want the machine to sort?
 5.| Which age group of people will use the machine?
-6.The machine should be portable or not?
+6.|The machine should be portable or not?
 
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
