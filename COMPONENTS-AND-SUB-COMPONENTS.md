@@ -19,7 +19,7 @@ Their primary function is to hold things or components together.
 It provides mechanical support.
 
 ### Servo motors
-Servo motors are used to segregate different objects based on their shape. They are also used in precise positioning and robotics.
+Servo motors are used to segregate different. They are also used in precise positioning and robotics.
 
 ### Cables
 They are used to connect Arduino Uno , Arduino Mega or any board with the USB female A port of a computer.
