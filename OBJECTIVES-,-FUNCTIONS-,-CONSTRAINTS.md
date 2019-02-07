@@ -4,12 +4,13 @@
 
 SL.NO.|QUESTIONS|ANSWERS
 -|-|-
-1.|Which type of machine do you want?
-2.|What you want the machine to sort?
-3.|Should it sort based on weight or shape?
-4.|What are the different shapes you want the machine to sort?
-5.| Which age group of people will use the machine?
-6.|The machine should be portable or not?
+1.|Which type of machine do you want?|Sorting machine
+2.|What you want the machine to sort?|Biscuits
+3.|should it sort single or packed biscuits?|Both
+3.|Should it sort based on weight or shape?|Shape
+4.|What are the different shapes you want the machine to sort?Rectangle,circle
+5.| Which age group of people will use the machine?25-50
+6.|The machine should be portable or not?Portable
 
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
