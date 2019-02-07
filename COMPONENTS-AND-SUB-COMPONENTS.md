@@ -19,7 +19,7 @@ Their primary function is to hold things or components together.
 It provides mechanical support.
 
 ### Servo motors
-Servo motors are used to segregate different. They are also used in precise positioning and robotics.
+Servo motor. They are also used in precise positioning and robotics.
 
 ### Cables
 They are used to connect Arduino Uno , Arduino Mega or any board with the USB female A port of a computer.
@@ -28,13 +28,17 @@ They are used to connect Arduino Uno , Arduino Mega or any board with the USB fe
 Used to write and upload computer code to the physical board. It contains everything needed to support the micro=controller, simply connect it to a computer with a USB cable or power it with AC to DC adapter or battery to get started. 
 
 ### Conveyor belt
-Belt conveyor technology is also used in conveyor transport. A conveyor belt system of inclined, vertical, and L shaped are used in combination to transport luggage to the appropriate plane.
+Belt conveyor technology is also used in conveyor transport.It is used to transport the materials for further sorting.
 
 ### Sensors                                       
-Ultrasonic sensors measure the distance of target objects or materials through the air using non-contact technology.
+
+IR sensors are used in  our project.
+
+These sense the object if any.
+
+These pass infrared rays to detect the object.
 
 ### Acrylic Sheet
-Acrylic sheet, because of its impact and corrosion resistance, is an ideal choice for robotic arm and the covering of the machine. They are also used in Commercial and structural glazing, plastic and metal fabrication.
-
+Acrylic sheet, because of its impact and corrosion resistance, is an ideal choice for robotic arm and the covering of the machine. 
 ### 30 RPM DC Motor
-DC Motors are used for portable power tools and appliances. 30 rpm 12V DC geared motors are used for robotics applications.
+DC Motors are used for portable power tools and appliances. 30 rpm 12V DC geared motors are used for robotics applications.They are used in conveyor belt,to move it clockwise or anticlockwise.
