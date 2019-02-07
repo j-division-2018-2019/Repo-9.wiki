@@ -24,7 +24,7 @@ Ms.SUSHMA V.
 
 2.Team: Batch no.J-9
 
-3.Client: Ms.Sushma
+3.Client: Ms.Sushma V.
 
 4.User: Grocery Shop Owner
 
