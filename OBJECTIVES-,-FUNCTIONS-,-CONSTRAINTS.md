@@ -11,6 +11,36 @@ SL.NO.|QUESTIONS|ANSWERS
 5.| Open biscuits should be fed in single or in bundle?|Single
 6.|Should the user be asked whether the biscuit is single/bundle or it should sense on its own?|The user should be asked
 
+1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
+
+Objectives|Type of sorting|uses|user|Portability|type of feeding|Sensing
+-|-|-|-|-|-|-
+Type of sorting|***|A|B|C|D|E
+uses|A|***|B|C|D|E
+user|A|B|***|C|D|E
+Portability|A|B|C|***|D|E
+type of feeding|A|B|C|D|***|E
+Sensing|A|B|C|D|E|***
+
+Rank the objectives in order of decreasing value of importance and the list is
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+Problem definition version 1.1:
+
+ 
+
 **FUNCTIONS**
 
 
@@ -35,8 +65,15 @@ SL.NO|QUESTIONS|ANSWERS
 3.|What should be the size of the machine?|No specifications as such
 4.|Whether the machine should have trolley or not?|No
 
+Identify constraints:-
+1.
 
+2.
 
+3.
+4.
+
+Problem definition version 1.3:-
 
 
 
