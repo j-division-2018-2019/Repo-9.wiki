@@ -19,11 +19,11 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 Objectives|Sorting|Automatic or semi-automatic|Portability|User|Maintenance|Total
 -|-|-|-|-|-|-|-
-Sorting|***|1|1|0|1|0|3
-Automatic or semi-automatic|0|0|***|0|0|1|1
-Portability|0|1|0|***|0|0|1
-user|0|1|0|0|***|1|2
-Maintenance|0|0|0|0|0|***|0
+Sorting|***|1|1|0|1|3
+Automatic or semi-automatic|0|0|***|0|0|1
+Portability|0|1|0|***|0|1
+user|0|1|0|0|***|2
+Maintenance|0|0|0|0|***|0
 
 Rank the objectives in order of decreasing value of importance and the list is
 
