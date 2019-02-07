@@ -25,6 +25,7 @@ type of feeding|A|B|C|D|***|E
 Sensing|A|B|C|D|E|***
 
 Rank the objectives in order of decreasing value of importance and the list is
+
 1.
 
 2.
@@ -37,7 +38,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
 
-Problem definition version 1.1:
+PROBLEM DEFINITION VERSION 1.1:****
 
  
 
@@ -66,11 +67,13 @@ SL.NO|QUESTIONS|ANSWERS
 4.|Whether the machine should have trolley or not?|No
 
 IDENTIFY CONSTRAINTS****:-
+
 1.
 
 2.
 
 3.
+
 4.
 
 Problem definition version 1.3:-
