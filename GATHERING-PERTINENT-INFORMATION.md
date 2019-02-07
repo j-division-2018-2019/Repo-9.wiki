@@ -37,11 +37,7 @@ https://www.youtube.com/watch?v=BmNUY8BFvRY
 
 ### References
 
-https://www.youtube.com/watch?v=F_4-iwNcRfU
 
-
-https://www.youtube.com/watch?v=JRi2up-Y-zI
- 
 
 
 
