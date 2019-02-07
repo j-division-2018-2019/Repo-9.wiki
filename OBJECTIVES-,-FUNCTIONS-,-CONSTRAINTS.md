@@ -18,10 +18,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 Objectives|Type of sorting|uses|user|Portability|type of feeding|Maintenance|Total
 -|-|-|-|-|-|-|-
 Type of sorting|***|1|1|0|1|0|3
-Uses|1|***|0|1|1|0|3
-User|0|0|***|0|0|0|0
-Portability|0|0|0|***|0|0|0
-Type of feeding|1|1|0|0|***|1|3
+Uses|1|***|0|1|0|0|2
+User|0|0|***|0|0|1|1
+Portability|0|1|0|***|0|0|1
+Type of feeding|0|1|0|0|***|1|2
 Maintenance|0|0|0|0|0|***|0
 
 Rank the objectives in order of decreasing value of importance and the list is
