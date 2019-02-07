@@ -13,16 +13,17 @@ Sl.No.|ELECTRONICS|MECANICAL
 
 ### Battery
 The battery is the main source of electric energy which helps in all operations in our projects.  
+![](https://cdn.shopify.com/s/files/1/1891/7003/products/ZOLL_batteries_530x@2x.png?v=1491597340)
 
 ### Nuts and Bolts
 Their primary function is to hold things or components together.
 It provides mechanical support.
+![](http://www.boatus.com/Assets/www.boatus.com/magazines/boatus/2013/4AugSep/img/diy-02.jpg)
 
 ### Servo motors
-
 Servo motor is used to adjust the angle.
-
 In our project it is used to put the objects in different places by different angles. 
+
 
 ### Cables
 They are used to connect Arduino Uno , Arduino Mega or any board with the USB female A port of a computer.
