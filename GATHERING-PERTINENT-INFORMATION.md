@@ -26,13 +26,12 @@ This machine separates the materials based on colour.
 
 ### DIY PROJECTS
 
-* Sorting gems
+* Sorting gems[2]
 
-https://www.youtube.com/watch?v=4DbrWAGDADs
 
-* Sorting the materials by shape.
+* Sorting the materials by shape.[3]
 
-https://www.youtube.com/watch?v=BmNUY8BFvRY
+
 
 
 ### References
@@ -40,8 +39,9 @@ https://www.youtube.com/watch?v=BmNUY8BFvRY
 https://www.instructables.com/  [1]
 
 
+https://www.youtube.com/watch?v=4DbrWAGDADs  [2]
 
-
+https://www.youtube.com/watch?v=BmNUY8BFvRY  [3]
 
 
 
