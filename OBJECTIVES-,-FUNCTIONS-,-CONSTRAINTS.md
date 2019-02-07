@@ -18,10 +18,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 Objectives|Type of sorting|uses|user|Portability|type of feeding|Sensing
 -|-|-|-|-|-|-
 Type of sorting|***|A|B|C|D|E
-uses|A|***|B|C|D|E
-user|A|B|***|C|D|E
+Uses|A|***|B|C|D|E
+User|A|B|***|C|D|E
 Portability|A|B|C|***|D|E
-type of feeding|A|B|C|D|***|E
+Type of feeding|A|B|C|D|***|E
 Sensing|A|B|C|D|E|***
 
 Rank the objectives in order of decreasing value of importance and the list is
@@ -38,7 +38,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
 
-PROBLEM DEFINITION VERSION 1.1:****
+**PROBLEM DEFINITION VERSION 1.1:**
 
  
 
