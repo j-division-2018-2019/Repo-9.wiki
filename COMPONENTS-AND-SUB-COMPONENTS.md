@@ -1,4 +1,4 @@
-## List of Componnents
+# List of Componnents
 
 Sl.No.|ELECTRONICS|MECANICAL
 -|-|-
@@ -9,7 +9,7 @@ Sl.No.|ELECTRONICS|MECANICAL
 5.|DC motor| 
 
 
-## Description of Components
+# Description of Components
 
 ### Batteries
 Batteries generate electrical energy. Batteries are fed into the Optisort on a conveyor belt, where each one is photographed by the machine's camera. Each image is then compared to a database of existing shots of different types of batteries, until a match is made. 
