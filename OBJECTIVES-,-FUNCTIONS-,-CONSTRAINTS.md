@@ -11,7 +11,7 @@ SL.NO.|QUESTIONS|ANSWERS
 5.| Open biscuits should be fed in single or in bundle?|Single
 6.|Should the user be asked whether the biscuit is single/bundle or it should sense on its own?|The user should be asked
 
-1.2 ****PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
@@ -66,7 +66,7 @@ SL.NO|QUESTIONS|ANSWERS
 3.|What should be the size of the machine?|No specifications as such
 4.|Whether the machine should have trolley or not?|No
 
-IDENTIFY CONSTRAINTS****:-
+**IDENTIFY CONSTRAINTS**:-
 
 1.
 
@@ -76,7 +76,7 @@ IDENTIFY CONSTRAINTS****:-
 
 4.
 
-Problem definition version 1.3:-
+**Problem definition version 1.3**
 
 
 
