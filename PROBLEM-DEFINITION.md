@@ -23,7 +23,7 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 14.|Should the user be asked whether the input is single or bundle?|Identify constraints
 15.|What is the maximum load?|Identify constraints  
 16.|How long you want the machine to run continuously|Identify constraints
-17.|Should the machine show any indication after sorting?|It should buzzer
+17.|Should the machine show any indication after sorting?|Identify constraints
 
 
 
@@ -38,10 +38,10 @@ Sl.No.|QUESTIONS|ANSWERS
 1.|Which type of machine do you want?|Sorting machine
 2.|What you want the machine to sort?|Biscuits
 3.|should it sort single or packed biscuits?|Both
-3.|Should it sort based on weight or shape?|Shape
-4.|What are the different shapes you want the machine to sort?|Rectangle,circle
-5.| Which age group of people will use the machine?|25-50
-6.|The machine should be portable or not?|Portable
+4.|Should it sort based on weight or shape?|Shape
+5.|What are the different shapes you want the machine to sort?|Rectangle,circle
+6.| Which age group of people will use the machine?|25-50
+7.|The machine should be portable or not?|Portable
 
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
@@ -86,7 +86,7 @@ SL.NO|QUESTIONS|ANSWERS
 2.|Should the machine count the number of items sorted?|No
 3.|Whether the machine be automatic or semi-automatic?|Semi-automatic
 4.|Should the machine show any indication after sorting?|It should buzzer
-
+5.|Do you want the machine to sort to pick the biscuits on its own from the lot?|Establish Functions
 
 
 **CONSTRAINTS**
