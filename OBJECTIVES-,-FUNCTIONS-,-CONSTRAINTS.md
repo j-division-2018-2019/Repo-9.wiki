@@ -20,22 +20,22 @@ Priority among various objectives is set through a technique called Pair-wise Co
 Objectives|Sorting|Automatic or semi-automatic|Portability|User|Maintenance|Total
 -|-|-|-|-|-|-
 Sorting|***|1|1|0|1|3
-Automatic or semi-automatic|0|0|***|0|0|1
+Automatic or semi-automatic|1|0|***|0|0|1
 Portability|0|1|0|***|0|1
-user|0|1|0|0|***|2
-Maintenance|0|0|0|0|***|0
+user|0|1|0|0|***|1
+Maintenance|0|0|0|1|***|1
 
 Rank the objectives in order of decreasing value of importance and the list is
 
-1.
+1.Sorting.
 
-2.
+2.Automatic or semi-automatic.
 
-3.
+3.Portability.
 
-4.
+4.Maintenance.
 
-5.
+5.User.
 
 Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows
 
