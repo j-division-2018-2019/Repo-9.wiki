@@ -1,8 +1,15 @@
- ### INTRODUCTION
+
+**NEED STATEMENT**
+
+In a cargo warehouse there is a need of sorting different packages based on shape and colour. The warehouse manager is wishing to automate this process.
+
+
+
+**INTRODUCTION**
 
 Due to the increase in demand of the manufacturing and marketing,it is required to fulfill the needs of fast manufacturing which is very difficult only by human workers alone.So the automated machines help us in these cases.With this need,we have come up with the sorting machine which sorts the materials or things based on colour and shape.This machine makes human work much more easier and faster.By this we can ensure errorless work.
 
-### EXISTING SOLUTIONS TO THE PROBLEMS
+**EXISTING SOLUTIONS TO THE PROBLEMS**
 
 1.Sorting materials by shape.
 
@@ -23,7 +30,7 @@ This machine separates the materials based on shape.[1]
 
 This machine separates the materials based on colour.
 
-### DIY PROJECTS
+**DIY PROJECTS**
 
 * Sorting gems[2]
 
@@ -47,7 +54,7 @@ In briefly, this system can identify any polygons. It uses a computer vision sys
 
 While moving a polygon on the conveyor camera gets the real time images and process it using computer vision software. To get a clear and stable images, conveyor need to stop under the camera. This is done by using laser beam. If laser beam is cut, external Arduino is identify it as object is present at the under of the camera. Arduino sends a signal to computer vision software over serial communication between Arduino and PC that run the computer vision software. Computer vision program identify the polygon and it sends a commant to Arduino to perform sorting system. Sorting system has rotatable plate. After Arduino sends the appropriate command to the sorting system, sorting plate is rotated and placed in front of the conveyor by a stepper motor to the exact place of pre-defined relevant polygon.
 
-# List of Componnents
+**List of Componnents**
 
 Sl.No.|COMPONENTS USED|WORKING PRINCIPLE
 -|-|-
