@@ -23,6 +23,8 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 14.|Should the user be asked whether the input is single or bundle?|Identify constraints
 15.|What is the maximum load?|Identify constraints  
 16.|How long you want the machine to run continuously|Identify constraints
+17.|Should the machine show any indication after sorting?|It should buzzer
+
 
 
 
@@ -83,6 +85,7 @@ SL.NO|QUESTIONS|ANSWERS
 1.|Do you want the machine to pick the biscuits on its own from the lot?|No
 2.|Should the machine count the number of items sorted?|No
 3.|Whether the machine be automatic or semi-automatic?|Semi-automatic
+4.|Should the machine show any indication after sorting?|It should buzzer
 
 
 
