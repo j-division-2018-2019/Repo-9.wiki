@@ -94,7 +94,7 @@ SL.NO|QUESTIONS|ANSWERS
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|What should be the dimensions of the machine?|
+1.|What should be the dimensions of the machine?|1 mtr*0.5 mtr
 2.|Should the user be asked whether the input material is single or bundle?|Yes
 3.|What is the max load?|1 pack of biscuit at a time
 4.|Do you want the machine to be fixed or movable?|Fixed
