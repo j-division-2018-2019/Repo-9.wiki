@@ -46,14 +46,14 @@ The way they have used  to detect colors is by using a camera.The main drawback 
 
 In briefly, this system can identify any polygons. It uses a computer vision system for that purpose. This identification is done while moving the polygon on the conveyor. Lot of industrial systems is used conveyor for moving their raw materials or productivity. So, this system can be used in many places in industrial environment. This computer vision software can be configured for identify a special polygon. So, this system can be used to sort each polygon shapes separately.
 
-While moving a polygon on the conveyor camera gets the real time images and process it using computer vision software. To get a clear and stable images, conveyor need to stop under the camera. This is done by using laser beam. If laser beam is cut, external Arduino is identify it as object is present at the under of the camera. Arduino sends a signal to computer vision software over serial communication between Arduino and PC that run the computer vision software. Computer vision program identify the polygon and it sends a commant to Arduino to perform sorting system. Sorting system has rotatable plate. After Arduino sends the appropriate command to the sorting system, sorting plate is rotated and placed in front of the conveyor by a stepper motor to the exact place of pre-defined relevant polygon.
+While moving a polygon on the conveyor camera gets the real time images and process it using computer vision software. To get a clear and stable images, conveyor need to stop under the camera. This is done by using laser beam. If laser beam is cut, external Arduino is identify it as object is present at the under of the camera. Arduino sends a signal to computer vision software over serial communication between Arduino and PC that run the computer vision software. Computer vision program identify the polygon and it sends a command to Arduino to perform sorting system. Sorting system has rotatable plate. After Arduino sends the appropriate command to the sorting system, sorting plate is rotated and placed in front of the conveyor by a stepper motor to the exact place of pre-defined relevant polygon.
 
-**List of Componnents**
+**List of Components**
 
 Sl.No.|COMPONENTS USED|WORKING PRINCIPLE
 -|-|-
-1.|Battery|Sorce of electricity
-2.|Adaptor|Supplies required amount of electricity 
+1.|Battery|Source of electricity
+2.|Adapter|Supplies required amount of electricity 
 3.|Arduino|Required for programming and controlling 
 4.|Servo motor|Mechanical rotations with certain angles 
 5.|DC motor| mechanical rotations 
@@ -103,7 +103,7 @@ fig(4).Cables
 
 **Arduino** 
 
-Used to write and upload computer code to the physical board. It contains everything needed to support the micro=controller, simply connect it to a computer with a USB cable or power it with AC to DC adapter or battery to get started. They are equipped with sets of digital and analog inputs/outputs pins that may be interfacedto various expansion boards or breadboards and other circuits.The boards feature serial communications interfaces,including Universal Serial Bus on some models,which are also used for loading programs from personal computers. 
+Used to write and upload computer code to the physical board. It contains everything needed to support the micro=controller, simply connect it to a computer with a USB cable or power it with AC to DC adapter or battery to get started. They are equipped with sets of digital and analog inputs/outputs pins that may be interfaced to various expansion boards or breadboards and other circuits.The boards feature serial communications interfaces,including Universal Serial Bus on some models,which are also used for loading programs from personal computers. 
 
 ![](https://camo.githubusercontent.com/d4c80354949731c6213bc56b67f538e4186e510e/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476354306c5451624a4178566b5f334c4541616d4e752d46675479596b5a4379524a45696b44747a2d6c59484d5f74764231356d5477)
 
@@ -174,7 +174,7 @@ fig(12).Bread Board
 
 **POTENTIOMETER 10k**
 
-A potentiometer is a three-terminal resistor with  a sliding or rotating contact that forms an adjustable voltage divider.If only two terminals are use,one end and the wiper,it acts as a variable resistor or rheostat.The measuring instrument called potentioment  is essentially a voltage divider used for measuring electric potential.
+A potentiometer is a three-terminal resistor with  a sliding or rotating contact that forms an adjustable voltage divider.If only two terminals are use,one end and the wiper,it acts as a variable resistor or rheostat.The measuring instrument called potentiometer  is essentially a voltage divider used for measuring electric potential.
 
 ![](https://www.elprocus.com/wp-content/uploads/2017/03/potentiometer2.jpg)
 
