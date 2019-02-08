@@ -115,7 +115,7 @@ To design a sorting machine which sorts packed or open biscuits based on their s
 
 **Problem definition version 1.3**
 
-To design a sorting machine which sorts packed or open biscuits based on their shape and which is portable.The machine can be used by the people between the age group of twenty five to fifty which has a low maintenance.The machine has a fixed dimension.The user should choose between packed or single biscuits before sorting.The user should not exceed the max load limit and working hours provided to the machine.The user should provide open or packed biscuits manually to the machine.The machine can count the number of items sorted.The machine is semi-automatic and the inputs should be provided manually by the user to the machine.
+To design a sorting machine which sorts packed or open biscuits based on their shape and which is portable.The machine can be used by the people between the age group of twenty five to fifty which has a low maintenance.The user should choose between packed or single biscuits before sorting.The user should not exceed the max load  of 1 pack of biscuits and working hours should not exceed more than 3 hours .The user should provide open or packed biscuits manually to the machine.The machine can count the number of items sorted.The inputs like whether the biscuit is single or packed ,on and off of the machine should be provided manually by the user to the machine.
 
 
 
