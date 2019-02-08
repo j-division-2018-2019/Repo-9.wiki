@@ -51,8 +51,7 @@ SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|Do you want the machine to pick the biscuits on its own from the lot?|No
 2.|Should the machine count the number of items sorted?|No
-3.|What should be the price of the machine?|Affordable
-4.|Whether the machine be automatic or semi-automatic?|Semi-automatic
+3.|Whether the machine be automatic or semi-automatic?|Semi-automatic
 
 
 
@@ -69,13 +68,15 @@ SL.NO|QUESTIONS|ANSWERS
 
 **IDENTIFY CONSTRAINTS**:-
 
-1.
+1.Dimensions of the machine.
 
-2.
+2.User input.
 
-3.
+3.Max load.
 
 4.
+
+5.Working hours of machine.
 
 **Problem definition version 1.3**
 
