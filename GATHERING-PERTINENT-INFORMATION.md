@@ -1,10 +1,4 @@
 
-**NEED STATEMENT**
-
-In a cargo warehouse there is a need of sorting different packages based on shape and colour. The warehouse manager is wishing to automate this process.
-
-
-
 **INTRODUCTION**
 
 Due to the increase in demand of the manufacturing and marketing,it is required to fulfill the needs of fast manufacturing which is very difficult only by human workers alone.So the automated machines help us in these cases.With this need,we have come up with the sorting machine which sorts the materials or things based on colour and shape.This machine makes human work much more easier and faster.By this we can ensure errorless work.
@@ -25,7 +19,7 @@ This machine separates the materials based on shape.[1]
 
 ![](https://cdn.instructables.com/FRH/N22D/IX0PVUT1/FRHN22DIX0PVUT1.RECTANGLE1.jpg)
 
-(a)candy sorting machine
+fig(a).Candy sorting machine
 
 
 This machine separates the materials based on colour.
@@ -78,12 +72,16 @@ The battery is the main source of electric energy which helps in all operations 
 
 ![](https://camo.githubusercontent.com/42a86af1acf511b7bb9b55ffe9bf11884bab6dbf/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e643947635149474153675636724662524879675155512d4e487753436a494a6e372d6b537831706e6d56527669743764515434516d65)
 
+fig(1).Battery
+
 **Nuts and Bolts** 
 
 Their primary function is to hold things or components together.
 It provides mechanical support.
 
 ![](https://camo.githubusercontent.com/4352c8e4f5bca9cef429648a7873dc08b84af174/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e64394763537977705638516e367045696642444b46634e5878587364636551422d62796f6c4d726532414c712d674f6146726a6d5447)
+
+fig(2).Nuts and Bolts
 
 **Servo motors** 
 
@@ -92,6 +90,8 @@ Servo motor is used to adjust the angle.In our project it is used to put the obj
 
 ![](https://camo.githubusercontent.com/40b0d139c28dbc10557b94f3c1dd24c3205d6dd7/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476352313066794b324a68334f364a596d74696a672d6d7967436666686967714a392d66454b53646732625878314b6c71453077)
 
+fig(3).Servo motors
+
 **Cables**
 
 
@@ -99,11 +99,15 @@ They are used to connect Arduino Uno , Arduino Mega or any board with the USB fe
 
 ![](https://camo.githubusercontent.com/70f02489aecf805423034f9bb1f5a72ad61575a2/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476354307a61557645596e4678762d4d72666c32525155373667494e4e61535966613732596c5a74547744703472704734756b4b)
 
+fig(4).Cables
+
 **Arduino** 
 
 Used to write and upload computer code to the physical board. It contains everything needed to support the micro=controller, simply connect it to a computer with a USB cable or power it with AC to DC adapter or battery to get started. They are equipped with sets of digital and analog inputs/outputs pins that may be interfacedto various expansion boards or breadboards and other circuits.The boards feature serial communications interfaces,including Universal Serial Bus on some models,which are also used for loading programs from personal computers. 
 
 ![](https://camo.githubusercontent.com/d4c80354949731c6213bc56b67f538e4186e510e/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e3a414e6439476354306c5451624a4178566b5f334c4541616d4e752d46675479596b5a4379524a45696b44747a2d6c59484d5f74764231356d5477)
+
+fig(5).Arduino
 
 **Conveyor belt**
 
@@ -112,6 +116,7 @@ Belt conveyor technology is also used in conveyor transport.It is used to transp
 
 ![](https://photos.gograph.com/thumbs/CSP/CSP993/new-conveyor-isolated-on-white-drawing_k15147010.jpg)
 
+fig(6).Conveyor Belt
 
 **Sensors**                                     
 
@@ -120,6 +125,7 @@ IR sensors are used in  our project.These sense the object if any.These pass inf
 
 ![](http://www.marvinsafe.com/wp-content/uploads/197-best-diy-arduino-ponents-images-on-pinterest-ir-sensor-arduino-150x150.jpg)
 
+fig(7).Sensor
 
 **Acrylic Sheet** 
 
@@ -128,6 +134,8 @@ Acrylic sheet, because of its impact and corrosion resistance, is an ideal choic
 
 ![](http://media.gettyimages.com/vectors/acrylic-vector-empty-plastic-holder-for-business-card-vector-id626246320?s=170x170)
 
+fig(8).Acrylic Sheet
+ 
  **DC Motor**
 
 
@@ -135,6 +143,7 @@ DC Motors are used for portable power tools and appliances. 30 rpm 12V DC geared
 
 ![](https://media.istockphoto.com/photos/small-dc-motor-gear-on-isolated-white-backgroud-picture-id671415866?s=170x170)
 
+fig(9).DC motor
 
 **ADAPTER**
 
@@ -143,6 +152,7 @@ An adapter is a type of external power supply,often enclosed in case similar to 
 
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVVfuSdB_7z5wLayhCyQkQimzDWtKD_jhhZRQ0uiErjUSM1ulKTA)
 
+fig(10).Adapter
 
 **STEPPER MOTOR**
 
@@ -152,6 +162,7 @@ A stepper motor or step motor or stepping motor is a brushless DC electric motor
 
  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLcaNINsbtMb45Y4RP0EzrmbZ4oRLOm6pJ1RJ2RyiipWm7Ilpd)
 
+fig(11).Stepper Motor
 
 **Bread board**
 
@@ -159,12 +170,15 @@ A bread board is construction base for prototyping of electronics.Originally it 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZfvRVRqOnhGwOy5927qx_xfzKzvDeC-K6ykTq6WD7TRdDQJ2l)
 
+fig(12).Bread Board
+
 **POTENTIOMETER 10k**
 
 A potentiometer is a three-terminal resistor with  a sliding or rotating contact that forms an adjustable voltage divider.If only two terminals are use,one end and the wiper,it acts as a variable resistor or rheostat.The measuring instrument called potentioment  is essentially a voltage divider used for measuring electric potential.
 
 ![](https://www.elprocus.com/wp-content/uploads/2017/03/potentiometer2.jpg)
 
+fig(13).Potentiometer
 
 ### References
 
