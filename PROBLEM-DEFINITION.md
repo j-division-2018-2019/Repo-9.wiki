@@ -9,21 +9,20 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 -|-|-
 1.|Which type of machine you want?|Establish client's objectives
 2.|What you want the machine to sort?|Establish client's objectives
-3.|Should it sort single or packed biscuits?|   Establish client's objectives
-4.|Should it sort based on weight or shape?|Establish client's objectives
-5.|What are the different shapes you want the machines to sort?|Establish client's objectives
-6.|Which age group of people will use the machine?|Establish client's objectives
-7.|The machine should be portable or not?|Establish client's objectives
-8.|Do you want the machine to sort to pick the biscuits on its own from the lot?|Establish Functions
+3.|On what basis should the machine sort?|   Establish client's objectives
+4.|What colours of pearls should it sort?|Establish client's objectives
+5.|Which age group of people will use the machine?|Establish client's objectives
+6.|The machine should be portable or not?|Establish client's objectives
+7.|How many different sizes should the machine sort?|Establish Functions
+8.|Do you want the machine to pick the pearls  on its own? |Establish Functions
 9.|Should the machine count the number items sorted?|Establish Function
 10.|You want the machine to be fixed or movable?|Establish Function
 11.|Whether the machine should be automatic and semiautomatic?|Establish Function
-12.|what should be price of the machine?|Identify constraints
+12.|What should be price of the machine?|Identify constraints
 13.|What should be the dimensions of the machine?|Identify constraints
-14.|Should the user be asked whether the input is single or bundle?|Identify constraints
-15.|What is the maximum load?|Identify constraints  
-16.|How long you want the machine to run continuously|Identify constraints
-17.|Should the machine show any indication after sorting?|Identify constraints
+14.|What is the maximum load?|Identify constraints  
+15.|How long you want the machine to run continuously|Identify constraints
+16.|Should the machine show any indication after sorting?|Identify constraints
 
 
 
@@ -36,12 +35,12 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 Sl.No.|QUESTIONS|ANSWERS
 -|-|-
 1.|Which type of machine do you want?|Sorting machine
-2.|What you want the machine to sort?|Biscuits
-3.|should it sort single or packed biscuits?|Both
-4.|Should it sort based on weight or shape?|Shape
-5.|What are the different shapes you want the machine to sort?|Rectangle,circle
-6.| Which age group of people will use the machine?|25-50
-7.|The machine should be portable or not?|Portable
+2.|What you want the machine to sort?|pearls
+3.|On what basis should the machine sort?|size and colour
+4.|What colours of pearls should it sort?|White,black and red
+5.| Which age group of people will use the machine?|25-50
+6.|The machine should be portable or not?|Portable
+
 
 
 1.2 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
@@ -82,11 +81,14 @@ To design a sorting machine which sorts packed or open biscuits based on their s
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|Do you want the machine to pick the biscuits on its own from the lot?|No
-2.|Should the machine count the number of items sorted?|No
-3.|Whether the machine be automatic or semi-automatic?|Semi-automatic
-4.|Should the machine show any indication after sorting?|It should buzzer
-5.|Do you want the machine to sort to pick the biscuits on its own from the lot?|Establish Functions
+1.|How many different sizes should the machine sort?|3
+2.|Do you want the machine to pick the pearls  on its own? |No
+3.|Should the machine count the number items sorted?|No
+4.|You want the machine to be fixed or movable?|Fixed
+5.|Whether the machine should be automatic and semiautomatic?|Semiautomatic
+
+
+
 
 
 **CONSTRAINTS**
@@ -94,11 +96,11 @@ SL.NO|QUESTIONS|ANSWERS
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|What should be the dimensions of the machine?|1 mtr x 0.5 mtr
-2.|Should the user be asked whether the input material is single or bundle?|Yes
-3.|What is the max load?|1 pack of biscuit at a time
-4.|Do you want the machine to be fixed or movable?|Fixed
-5.|What should be the maximum working hours of the machine?|2 hours
+1.|What should be price of the machine?|4000-5000
+2.|What should be the dimensions of the machine?|1 mtr x 0.5 mtr
+3.|What is the maximum load?|1 pearl at a time  
+4.|How long you want the machine to run continuously|2 hours
+5.|Should the machine show any indication after sorting?|It should buzzer
 
 **IDENTIFY CONSTRAINTS**:-
 
