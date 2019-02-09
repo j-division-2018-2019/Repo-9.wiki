@@ -5,21 +5,31 @@ Due to the increase in demand of the manufacturing and marketing,it is required 
 
 **EXISTING SOLUTIONS TO THE PROBLEMS**
 
-1.Sorting materials by shape.
+1.Sorting materials by size.
 
 
  
 
 
-This machine separates the materials based on shape.[1]
 
 
 
 2.Sorting materials based on colour.[1]
 
+* 
 ![](https://cdn.instructables.com/FRH/N22D/IX0PVUT1/FRHN22DIX0PVUT1.RECTANGLE1.jpg)
 
 fig(a).Candy sorting machine
+
+
+ * 
+![](https://cdn-blog.adafruit.com/uploads/2014/04/candy-sorting-machine.jpg)
+
+fig(b).Gems sorting machine.
+
+ Sometimes things just get to you, like those pesky bags of randomly assorted candies. [Torsten] decided to build a sorting machine capable of sorting Skittles or M&Ms into separate cups by color at around 80 pieces per minute. It’s a great implementation, using an Arduino Duo. He based the code on the principles of a finite-state machine, in order to make it as quick as possible.
+
+It works as you would expect: When a candy piece is loaded, the color is determined using an RGB sensor. A 360-degree servo is used to move the chute to the proper position, and interestingly, the system preemptively releases the candy before the chute is in position in order to maximize the speed. 
 
 
 This machine separates the materials based on colour.
