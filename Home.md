@@ -22,11 +22,11 @@ EVEN SEMESTER
 
 Ms.SUSHMA V.
 
-1.Need statement: "Biscuit Sorting Machine"
+1.Need statement: "Pearl Sorting Machine"
 
 2.Team: Batch no.J-9
 
 3.Client: Ms.Sushma V.
 
-4.User: Grocery Shop Owner
+4.User: Jewellery shop owner 
 
