@@ -86,7 +86,7 @@ SL.NO|QUESTIONS|ANSWERS
 3.|Should the machine count the number items sorted?|No
 4.|You want the machine to be fixed or movable?|Fixed
 5.|Whether the machine should be automatic and semiautomatic?|Semiautomatic
-
+6.|Should the machine show any indication after sorting?|It should buzz.
 
 
 
@@ -100,7 +100,7 @@ SL.NO|QUESTIONS|ANSWERS
 2.|What should be the dimensions of the machine?|1 mtr x 0.5 mtr
 3.|What is the maximum load?|1 pearl at a time  
 4.|How long you want the machine to run continuously|2 hours
-5.|Should the machine show any indication after sorting?|It should buzzer
+5.|...|...
 
 **IDENTIFY CONSTRAINTS**:-
 
