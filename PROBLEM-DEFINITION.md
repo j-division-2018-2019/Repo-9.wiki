@@ -116,7 +116,8 @@ SL.NO|QUESTIONS|ANSWERS
 
 **Problem definition version 1.2**
 
-To design a sorting machine which sorts packed or open biscuits based on their shape and which is portable.The machine can be used by the people between the age group of twenty five to fifty which has a low maintenance.The machine has a fixed dimension.The user should choose between packed or single biscuits before sorting.The user should not exceed the max load limit and working hours provided to the machine.
+To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.
+The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.
 
 **Problem definition version 1.3**
 
