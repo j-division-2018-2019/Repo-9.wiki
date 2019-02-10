@@ -71,7 +71,7 @@ Based on the information gathered through interaction with client,initial survey
 
 **PROBLEM DEFINITION VERSION 1.1:**
 
-To design a sorting machine which sorts packed or open biscuits based on their shape and which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.
+To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.
 
  
 
