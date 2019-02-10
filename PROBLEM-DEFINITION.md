@@ -116,12 +116,18 @@ SL.NO|QUESTIONS|ANSWERS
 
 **Problem definition version 1.2**
 
-To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.
-The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.
+To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.
+
 
 **Problem definition version 1.3**
 
-To design a sorting machine which sorts packed or open biscuits based on their shape and which is portable.The machine can be used by the people between the age group of twenty five to fifty which has a low maintenance.The user should choose between packed or single biscuits before sorting.The user should not exceed the max load  of 1 pack of biscuit and working hours should not exceed more than 3 hours .The user should provide open or packed biscuits manually to the machine.The machine can count the number of items sorted.The inputs like whether the biscuit is single or packed ,on and off of the machine should be provided manually by the user to the machine.
+To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.The machine can sort three different types of color and shape of pearls.The machine cannot pick the pearl on its own,its a semiautomatic device which is fixed at a particular place.The machine buzzes after sorting each pearl.
+
+
+
+
+
+
 
 
 
