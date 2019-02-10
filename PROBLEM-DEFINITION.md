@@ -21,7 +21,7 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 12.|What should be price of the machine?|Identify constraints
 13.|What should be the dimensions of the machine?|Identify constraints
 14.|What is the maximum load?|Identify constraints  
-15.|How long you want the machine to run continuously|Identify constraints
+15.|How long do you want the machine to run continuously|Identify constraints
 16.|Should the machine show any indication after sorting?|Identify constraints
 
 
