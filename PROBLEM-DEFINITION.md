@@ -100,7 +100,7 @@ SL.NO|QUESTIONS|ANSWERS
 2.|What should be the dimensions of the machine?|1 mtr x 0.5 mtr
 3.|What is the maximum load?|1 pearl at a time  
 4.|How long you want the machine to run continuously|2 hours
-5.|...|...
+5.|What should be the weight of the machine?|3-4kg
 
 **IDENTIFY CONSTRAINTS**:-
 
