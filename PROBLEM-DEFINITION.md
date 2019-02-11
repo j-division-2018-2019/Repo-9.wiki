@@ -49,9 +49,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 Objectives|**Accuracy**|**Speed**|**Portability**|**Aesthetics**|**Total**
 -|-|-|-|-|-
-**Accuracy**|***|1|1|0|1|3
+**Accuracy**|***|1|1|0|3|
 **Speed**|1|***|0|0|1
-**Portability**|0|1|***|0|1|2
+**Portability**|0|1|***|0|1|
 **Aesthetics**|0|0|0|***|0
 
 Rank the objectives in order of decreasing value of importance and the list is
