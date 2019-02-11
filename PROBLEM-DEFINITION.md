@@ -47,11 +47,12 @@ Sl.No.|QUESTIONS|ANSWERS
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-Objectives|**Sorting**|**Automatic or semi-automatic**|**Portability**|**Total**
+Objectives|**Accuracy**|**Speed**|**Portability**|**Aesthetics**|**Total**
 -|-|-|-|-
-**Sorting**|***|1|1|0|1|3
-**Automatic or semi-automatic**|1|***|0|0|0|1
+**Accuracy**|***|1|1|0|1|3
+**Speed**|1|***|0|0|1
 **Portability**|0|1|***|0|0|1
+**Aesthetics**|0|0|0|***|0
 
 Rank the objectives in order of decreasing value of importance and the list is
 
