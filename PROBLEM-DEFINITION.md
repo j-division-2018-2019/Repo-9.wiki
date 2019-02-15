@@ -13,16 +13,17 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 4.|What colours of pearls should it sort?|Establish client's objectives
 5.|Which age group of people will use the machine?|Establish client's objectives
 6.|The machine should be portable or not?|Establish client's objectives
-7.|How many different sizes should the machine sort?|Establish Functions
-8.|Do you want the machine to pick the pearls  on its own? |Establish Functions
-9.|Should the machine count the number items sorted?|Establish Function
-10.|You want the machine to be fixed or movable?|Establish Function
-11.|Whether the machine should be automatic and semiautomatic?|Establish Function
-12.|What should be price of the machine?|Identify constraints
-13.|What should be the dimensions of the machine?|Identify constraints
-14.|What is the maximum load?|Identify constraints  
-15.|How long do you want the machine to run continuously|Identify constraints
-16.|Should the machine show any indication after sorting?|Identify constraints
+7.|Should the machine have low maintenance or high maintenance?|Establish client's objectives
+8.|How many different sizes should the machine sort?|Establish Functions
+9.|Do you want the machine to pick the pearls  on its own? |Establish Functions
+10.|Should the machine count the number items sorted?|Establish Function
+11.|You want the machine to be fixed or movable?|Establish Function
+12.|Whether the machine should be automatic and semiautomatic?|Establish Function
+13.|What should be price of the machine?|Identify constraints
+14.|What should be the dimensions of the machine?|Identify constraints
+15.|What is the maximum load?|Identify constraints  
+16.|How long do you want the machine to run continuously|Identify constraints
+17.|Should the machine show any indication after sorting?|Identify constraints
 
 
 
@@ -40,6 +41,8 @@ Sl.No.|QUESTIONS|ANSWERS
 4.|What colours of pearls should it sort?|White,black and red
 5.| Which age group of people will use the machine?|25-50
 6.|The machine should be portable or not?|Portable
+7.|Should the machine have low maintenance or high maintenance?|Low maintenance
+
 
 
 
@@ -81,7 +84,7 @@ SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|How many different sizes should the machine sort?|3
 2.|Do you want the machine to pick the pearls  on its own? |No
-3.|Should the machine count the number items sorted?|No
+3.|Should the machine count the number items sorted?|yes
 4.|You want the machine to be fixed or movable?|Fixed
 5.|Whether the machine should be automatic and semiautomatic?|Semiautomatic
 6.|Should the machine show any indication after sorting?|It should buzz.
@@ -96,7 +99,7 @@ SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|What should be price of the machine?|4000-5000
 2.|What should be the dimensions of the machine?|0.5 mtr x 0.5 mtr
-3.|What is the maximum load?|1 pearl at a time  
+3.|How many pearls should it take at a time?|1 pearl at a time  
 4.|How long you want the machine to run continuously|2 hours
 5.|What should be the weight of the machine?|3-4kg
 
