@@ -10,7 +10,7 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 1.|Which type of machine you want?|Establish client's objectives
 2.|What you want the machine to sort?|Establish client's objectives
 3.|On what basis should the machine sort?|   Establish client's objectives
-4.|What colours of pearls should it sort?|Establish client's objectives
+4.|What colors of pearls should it sort?|Establish client's objectives
 5.|Which age group of people will use the machine?|Establish client's objectives
 6.|The machine should be portable or not?|Establish client's objectives
 7.|Should the machine have low maintenance or high maintenance?|Establish client's objectives
@@ -37,8 +37,8 @@ Sl.No.|QUESTIONS|ANSWERS
 -|-|-
 1.|Which type of machine do you want?|Sorting machine
 2.|What you want the machine to sort?|pearls
-3.|On what basis should the machine sort?|size and colour
-4.|What colours of pearls should it sort?|White,black and red
+3.|On what basis should the machine sort?|size and color
+4.|What colors of pearls should it sort?|White,black and red
 5.| Which age group of people will use the machine?|25-50
 6.|The machine should be portable or not?|Portable
 7.|Should the machine have low maintenance or high maintenance?|Low maintenance
@@ -72,7 +72,7 @@ Based on the information gathered through interaction with client,initial survey
 
 **PROBLEM DEFINITION VERSION 1.1:**
 
-To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.
+To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine is accurate and has a constant speed throughout. The machine can be used by the people belonging to the age group between 25 to 50.
 
  
 
@@ -117,12 +117,13 @@ SL.NO|QUESTIONS|ANSWERS
 
 **Problem definition version 1.2**
 
-To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.
+To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.
+The machine has a dimension of 0.5*0.5 m, the cost of our machine is around 4 to 5 thousand.The user should not exceed the max load limit i.e."1" and has a maximum working hours of 2.
 
 
 **Problem definition version 1.3**
 
-To design a sorting machine which sorts pearls based on size and color which is portable.The machine can be used by the people belonging to the age group between twenty five to fifty which has a low maintenance.The machine should have a fixed dimension,price and weight.The user should not exceed the max load limit and working hours provided to the machine.The machine can sort three different types of color and shape of pearls.The machine cannot pick the pearl on its own,its a semiautomatic device which is fixed at a particular place.The machine buzzes after sorting each pearl.
+To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.5*0.5 m, the cost of our machine is around 4 to 5 thousand.The user should not exceed the max load limit i.e."1" and has a maximum working hours of 2.The machine can sort 3 different types of color or shape of pearls.The machine cannot pick the pearl on its own,its a semiautomatic device which is fixed at a particular place.The machine buzzes after sorting each pearl.
 
 
 
