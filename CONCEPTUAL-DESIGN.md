@@ -24,7 +24,7 @@
 **Functions**|**Mean 1**|**Mean 2**|**Mean 3**
 -|-|-|-
 Material input|         |           | 
-Transferring| ![conveyor belt](https://user-images.githubusercontent.com/47084943/52898749-881d7c80-3196-11e9-99b5-5539b609a092.jpg)| | 
+Transferring| ![conveyor belt](https://user-images.githubusercontent.com/47084943/52898749-881d7c80-3196-11e9-99b5-5539b609a092.jpg)|![pipe](https://user-images.githubusercontent.com/47109920/52898874-4988c180-3198-11e9-99da-0687aba076db.jpg)|
 Sorting| | | 
 Collecting|||
 Indication|||
