@@ -26,7 +26,8 @@
 Material input|         |           | 
 Transferring| ![conveyor belt](https://user-images.githubusercontent.com/47084943/52898749-881d7c80-3196-11e9-99b5-5539b609a092.jpg)|![pipe](https://user-images.githubusercontent.com/47109920/52898874-4988c180-3198-11e9-99da-0687aba076db.jpg)|![robotic arm](https://user-images.githubusercontent.com/47109920/52899012-d84a0e00-3199-11e9-90f9-f0d9241669c3.jpg)
 Sorting| | | 
-Collecting|||
+Collecting|![cup](https://user-images.githubusercontent.com/47109920/52899153-a46fe800-319b-11e9-86c4-dc379cbb9e1f.jpg)
+||
 Indication|||
 
 
