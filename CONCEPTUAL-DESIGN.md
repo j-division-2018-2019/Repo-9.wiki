@@ -19,9 +19,15 @@
 
 ### Morphological Chart
 
--|-|-|-
+
 
 **Functions**|**Mean 1**|**Mean 2**|**Mean 3**
+-|-|-|-
+Material input|         |           | 
+Transferring| | | 
+Sorting| | | 
+Collecting|||
+Indication|||
 
 
 
