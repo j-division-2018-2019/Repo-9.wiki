@@ -25,7 +25,7 @@
 -|-|-|-
 Material input|         |           | 
 Transferring| ![conveyor belt](https://user-images.githubusercontent.com/47084943/52898749-881d7c80-3196-11e9-99b5-5539b609a092.jpg)|![pipe](https://user-images.githubusercontent.com/47109920/52898874-4988c180-3198-11e9-99da-0687aba076db.jpg)|![robotic arm](https://user-images.githubusercontent.com/47109920/52899012-d84a0e00-3199-11e9-90f9-f0d9241669c3.jpg)
-Sorting|![ir](https://user-images.githubusercontent.com/47084943/52912835-fbdd8900-326b-11e9-9579-d5357b3547b7.jpg)| | 
+Sorting|![ir](https://user-images.githubusercontent.com/47084943/52912835-fbdd8900-326b-11e9-9579-d5357b3547b7.jpg)|![ultrasonic](https://user-images.githubusercontent.com/47084943/52912856-46f79c00-326c-11e9-8f92-775a6f03deff.jpg)| 
 Collecting|![cup](https://user-images.githubusercontent.com/47109920/52899153-a46fe800-319b-11e9-86c4-dc379cbb9e1f.jpg)|![screenshot 7](https://user-images.githubusercontent.com/47084943/52912038-b4053480-3260-11e9-90de-ebf90b3ca596.png)|
 Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284-2d525680-3264-11e9-859e-7a62391df473.jpg)|![buzzer](https://user-images.githubusercontent.com/47084943/52912767-ee73cf00-326a-11e9-9e76-3ce2b135db9e.jpg)|![led](https://user-images.githubusercontent.com/47084943/52912820-b4ef9380-326b-11e9-8061-39af60172139.jpg)
 
