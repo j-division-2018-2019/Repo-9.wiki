@@ -7,6 +7,38 @@
 * Sensing of pearls.
 * Sorting.
 
+###  User interaction system behavior table
+
+ **1.Input and storage**
+
+User interaction|System behavior
+-|-
+1.Turn the machine on|Machines turn on
+||Check the availability of the pearl
+||It indicates the user whether to place a pearl or not
+|.|
+2.Places the pearl|Accepts the pearl
+||Moves the pearl
+
+**2.Sensing**
+
+User interaction|System behavior
+-|-
+Enter the code for sensing process|Pass under the sensor
+||Extract the code written
+||Sense the size of pearl
+||Sense the color of pearl
+
+**3.sorting**
+
+User interference|System behavior
+-|-
+Enter the code for sorting process|Extract the code
+||Sorts and places the pearls in compartments based on either size or color
+||Count the sorted pearls
+||Notify the user with a buzzer.
+
+
 ###  FUNCTIONAL TREE
 
 ![functional tree](https://user-images.githubusercontent.com/47084943/52857301-9b1f4680-30db-11e9-87b6-2ed7e8931d9a.png)
