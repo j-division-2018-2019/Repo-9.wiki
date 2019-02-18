@@ -14,7 +14,7 @@
 
 ### GLASS BOX REPRESENTATION
 
-![glass box](https://user-images.githubusercontent.com/47084943/52893863-dc543c80-3155-11e9-83b3-a7def04b31dc.png)
+![glass box](https://user-images.githubusercontent.com/47084943/52952052-44fb0f00-3338-11e9-99df-a063db86114a.png)
 
 
 ### Morphological Chart
