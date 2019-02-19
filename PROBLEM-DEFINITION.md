@@ -13,7 +13,7 @@ SL.NO|QUESTIONS|THIS QUESTIONS HELPS THE DESIGNERS TO
 4.|What colors of pearls should it sort?|Establish client's objectives
 5.|Which age group of people will use the machine?|Establish client's objectives
 6.|The machine should be portable or not?|Establish client's objectives
-7.|How many different sizes should the machine sort?|Establish Functions
+7.|How many different sizes should the machine sort?|Establish client's objectives
 8.|Do you want the machine to pick the pearls  on its own? |Establish Functions
 9.|Should the machine count the number items sorted?|Establish Function
 10.|You want the machine to be fixed or movable?|Establish Function
@@ -40,6 +40,7 @@ Sl.No.|QUESTIONS|ANSWERS
 4.|What colors of pearls should it sort?|White,black and red
 5.| Which age group of people will use the machine?|25-50
 6.|The machine should be portable or not?|Portable
+7.|How many different sizes should the machine sort?|2
 
 
 
@@ -70,7 +71,7 @@ Based on the information gathered through interaction with client,initial survey
 
 **PROBLEM DEFINITION VERSION 1.1:**
 
-To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine is accurate and has a constant speed throughout. The machine can be used by the people belonging to the age group between 25 to 50.
+To design a sorting machine which sorts 6 pearls based on either 2 different size and 3 different colors which is portable.The machine is accurate and has a constant speed throughout. The machine can be used by the people belonging to the age group between 25 to 50.
 
  
 
@@ -80,12 +81,11 @@ To design a sorting machine which sorts 3 pearls based on either size or color w
 
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
-1.|How many different sizes should the machine sort?|3
-2.|Do you want the machine to pick the pearls  on its own? |No
-3.|Should the machine count the number items sorted?|yes
-4.|You want the machine to be fixed or movable?|Fixed
-5.|Whether the machine should be automatic and semiautomatic?|Automatic
-6.|Should the machine show any indication after sorting?|It should buzz.
+1.|Do you want the machine to pick the pearls  on its own? |No
+2.|Should the machine count the number items sorted?|yes
+3.|You want the machine to be fixed or movable?|movable
+4.|Whether the machine should be automatic and semiautomatic?|Automatic
+5.|Should the machine show any indication after sorting?|It should buzz.
 
 
 
@@ -115,12 +115,12 @@ SL.NO|QUESTIONS|ANSWERS
 
 **Problem definition version 1.2**
 
-To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.
-The machine has a dimension of 0.5*0.5 m, the cost of our machine is around 4 to 5 thousand.The user should not exceed the max load limit i.e."1" and has a maximum working hours of 2.
+To design a sorting machine which sorts 6 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.
+The machine has a dimension of 0.3m x 0.3m x 0.3m, the cost of our machine is around 4000 to 5000.The user will  supply pearls in a bulk and the machine takes one at a time and has a maximum working hours of 2.
 
 
 **Problem definition version 1.3**
-To design a sorting machine which sorts 6 pearls based on  size and color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.3 x 0.3 x 0.3 m, the cost of our machine is around 4000 to 5000.It has a maximum working hours of 2.The machine can sort 3 different types of color and 2 shape of pearls.The machine takes the pearl one at a time on its own,its an automatic device which can be displaced or moved.The machine buzzes after sorting each pearl.
+To design a sorting machine which sorts 6 pearls based on  size and color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.3 x 0.3 x 0.3 m, the cost of our machine is around 4000 to 5000.It has a maximum working hours of 2.The machine can sort 3 different types of color and 2 shape of pearls.We supply the pearls in bulk,the machine takes the pearl one at a time on its own,its an automatic device which can be displaced or moved.The machine buzzes after sorting each pearl.
 
 
 
