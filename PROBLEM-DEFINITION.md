@@ -120,9 +120,8 @@ The machine has a dimension of 0.5*0.5 m, the cost of our machine is around 4 to
 
 
 **Problem definition version 1.3**
-
-To design a sorting machine which sorts 3 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.5*0.5 m, the cost of our machine is around 4 to 5 thousand.The user should not exceed the max load limit i.e."1" and has a maximum working hours of 2.The machine can sort 3 different types of color or shape of pearls.The machine cannot pick the pearl on its own,its a semiautomatic device which is fixed at a particular place.The machine buzzes after sorting each pearl.
-
+To design a sorting machine which sorts 6 pearls based on  size and color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.3*0.3*0.3 m, the cost of our machine is around 4 to 5 thousand.It has a maximum working hours of 2.The machine can sort 3 different types of color or shape of pearls.The machine cannot pick the pearl on its own,its 
+ an automatic device which is fixed at a particular place.The machine buzzes after sorting each pearl.
 
 
 
