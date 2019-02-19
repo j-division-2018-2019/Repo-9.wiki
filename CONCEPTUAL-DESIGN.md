@@ -62,12 +62,4 @@ Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284
 
 ## Sketches
 
-![whatsapp image 2019-02-19 at 8 16 00 am 2](https://user-images.githubusercontent.com/47118016/52987007-87e3e200-341f-11e9-9534-44a223fc8436.jpeg)
-
-![whatsapp image 2019-02-19 at 8 16 00 am 3](https://user-images.githubusercontent.com/47118016/52987105-de512080-341f-11e9-926b-bed2c1ba8260.jpeg)
-
-![whatsapp image 2019-02-19 at 8 16 00 am 4](https://user-images.githubusercontent.com/47118016/52987110-e1e4a780-341f-11e9-9f6d-4785fd4d2f03.jpeg)
-
-![whatsapp image 2019-02-19 at 8 16 00 am](https://user-images.githubusercontent.com/47118016/52987113-e4470180-341f-11e9-84a9-e3b5e5c2997e.jpeg)
-
-![whatsapp image 2019-02-19 at 8 16 00 am 1](https://user-images.githubusercontent.com/47118016/52987215-40aa2100-3420-11e9-9fa8-62a1abf7b101.jpeg)
+![whatsapp image 2019-02-18 at 6 46 10 pm 1](https://user-images.githubusercontent.com/47109920/52987397-d194e400-33af-11e9-86e2-7864be092480.jpeg)
