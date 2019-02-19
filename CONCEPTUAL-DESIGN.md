@@ -41,8 +41,7 @@ Enter the code for sorting process|Extract the code
 
 ###  FUNCTIONAL TREE
 
-![functional tree](https://user-images.githubusercontent.com/47084943/52857301-9b1f4680-30db-11e9-87b6-2ed7e8931d9a.png)
-
+![functional tree](https://user-images.githubusercontent.com/47109920/52991144-453eed00-33c0-11e9-8597-267d0430895c.png)
 
 ### GLASS BOX REPRESENTATION
 
