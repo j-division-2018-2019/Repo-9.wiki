@@ -62,4 +62,12 @@ Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284
 
 ## Sketches
 
+**Model 1**
 ![whatsapp image 2019-02-18 at 6 46 10 pm 1](https://user-images.githubusercontent.com/47109920/52987397-d194e400-33af-11e9-86e2-7864be092480.jpeg)
+
+
+**Model 2**
+
+![whatsapp image 2019-02-18 at 6 46 10 pm](https://user-images.githubusercontent.com/47109920/52987743-43b9f880-33b1-11e9-841c-516127502e3d.jpeg)
+
+
