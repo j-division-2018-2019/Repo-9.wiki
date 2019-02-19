@@ -13,7 +13,7 @@
 
 User interaction|System behavior
 -|-
-1.Turn the machine on|Machines turn on
+1.Turn the machine on|Machine turns on
 ||Check the availability of the pearl
 ||It indicates the user whether to place a pearl or not
 |.|
