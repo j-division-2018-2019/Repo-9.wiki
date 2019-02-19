@@ -37,7 +37,7 @@ Sl.No.|QUESTIONS|ANSWERS
 1.|Which type of machine do you want?|Sorting machine
 2.|What you want the machine to sort?|pearls
 3.|On what basis should the machine sort?|size and color
-4.|What colors of pearls should it sort?|White,black and red
+4.|What colors of pearls should it sort?|White,black
 5.| Which age group of people will use the machine?|25-50
 6.|The machine should be portable or not?|Portable
 7.|How many different sizes should the machine sort?|2
@@ -97,7 +97,7 @@ SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|What should be price of the machine?|4000-5000
 2.|What should be the dimensions of the machine?|0.3 mtr x 0.3 mtr x 0.3
-3.|How many pearls should it take at a time?|It takes all the pearls but sorts one pearl at atime.   
+3.|How many pearls should it take at a time?|It takes all the pearls but sorts one pearl at a time.   
 4.|How long you want the machine to run continuously|2 hours
 5.|What should be the weight of the machine?|3-4kg
 
@@ -115,13 +115,11 @@ SL.NO|QUESTIONS|ANSWERS
 
 **Problem definition version 1.2**
 
-To design a sorting machine which sorts 6 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.
-The machine has a dimension of 0.3m x 0.3m x 0.3m, the cost of our machine is around 4000 to 5000.The user will  supply pearls in a bulk and the machine takes one at a time and has a maximum working hours of 2.
+To design a sorting machine which sorts 4 pearls based on either size or color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine has a dimension of 0.3m x 0.3m x 0.3m, the cost of the sorting machine should be around 4000 to 5000.The machine should have a maximum working hours of 2.
 
 
 **Problem definition version 1.3**
-To design a sorting machine which sorts 6 pearls based on  size and color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate and has a constant speed throughout.The machine has a dimension of 0.3 x 0.3 x 0.3 m, the cost of our machine is around 4000 to 5000.It has a maximum working hours of 2.The machine can sort 3 different types of color and 2 shape of pearls.We supply the pearls in bulk,the machine takes the pearl one at a time on its own,its an automatic device which can be displaced or moved.The machine buzzes after sorting each pearl.
-
+To design a sorting machine which sorts 4 pearls based on  size and color which is portable.The machine can be used by the people belonging to the age group between 25 to 50.The machine is accurate .The machine has a dimension of 0.3 x 0.3 x 0.3 m, the cost of the sorting machine should be around 4000 to 5000.It has a maximum working hours of 2.The machine can sort 2 different types of color and 2 shape of pearls.Its an automatic device.The machine buzzes when the container gets emptied.
 
 
 
