@@ -34,7 +34,7 @@ Enter the code for sensing process|Pass under the sensor
 User interference|System behavior
 -|-
 Enter the code for sorting process|Extract the code
-||Sorts and places the pearls in compartments based on either size or color
+||Sorts and places the pearls in compartments based on both size and color
 ||Count the sorted pearls
 ||Notify the user with a buzzer.
 
