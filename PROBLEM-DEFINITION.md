@@ -84,7 +84,7 @@ SL.NO|QUESTIONS|ANSWERS
 2.|Do you want the machine to pick the pearls  on its own? |No
 3.|Should the machine count the number items sorted?|yes
 4.|You want the machine to be fixed or movable?|Fixed
-5.|Whether the machine should be automatic and semiautomatic?|Semiautomatic
+5.|Whether the machine should be automatic and semiautomatic?|Automatic
 6.|Should the machine show any indication after sorting?|It should buzz.
 
 
@@ -96,8 +96,8 @@ SL.NO|QUESTIONS|ANSWERS
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|What should be price of the machine?|4000-5000
-2.|What should be the dimensions of the machine?|0.5 mtr x 0.5 mtr
-3.|How many pearls should it take at a time?|1 pearl at a time  
+2.|What should be the dimensions of the machine?|0.3 mtr x 0.3 mtr x 0.3
+3.|How many pearls should it take at a time?|It takes all the pearls but sorts one pearl at atime.   
 4.|How long you want the machine to run continuously|2 hours
 5.|What should be the weight of the machine?|3-4kg
 
