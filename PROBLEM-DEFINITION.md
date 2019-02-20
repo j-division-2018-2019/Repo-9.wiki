@@ -96,7 +96,7 @@ SL.NO|QUESTIONS|ANSWERS
 SL.NO|QUESTIONS|ANSWERS
 -|-|-
 1.|What should be price of the machine?|4000-5000
-2.|What should be the dimensions of the machine?|0.3 mtr x 0.3 mtr x 0.3
+2.|What should be the dimensions of the machine?|0.3 mtr x 0.3 mtr x 0.3 mtr
 3.|How many pearls should it take at a time?|It takes all the pearls but sorts one pearl at a time.   
 4.|How long you want the machine to run continuously|2 hours
 5.|What should be the weight of the machine?|3-4kg
