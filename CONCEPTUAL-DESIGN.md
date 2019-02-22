@@ -15,10 +15,10 @@ User interaction|System behavior
 -|-
 1.Turn the machine on|Machine turns on
 ||Check the availability of the pearl
-||It indicates the user whether to place a pearl or not
 |.|
 2.Places the pearl|Accepts the pearl
 ||Moves the pearl
+||Individual feeding of the pearl
 
 **2.Sensing**
 
@@ -26,8 +26,8 @@ User interaction|System behavior
 -|-
 Enter the code for sensing process|Pass under the sensor
 ||Extract the code written
-||Sense the size of pearl
 ||Sense the color of pearl
+||Sense the size of pearl
 
 **3.sorting**
 
