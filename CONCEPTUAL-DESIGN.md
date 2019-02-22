@@ -46,6 +46,8 @@ Enter the code for sorting process|Extract the code
 
 ### GLASS BOX REPRESENTATION
 
+![glass box](https://user-images.githubusercontent.com/47084943/53220266-7fa2c700-3618-11e9-8649-2d2149273493.png)
+
 
 ### Morphological Chart
 
