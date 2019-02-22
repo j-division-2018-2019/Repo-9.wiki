@@ -41,10 +41,11 @@ Enter the code for sorting process|Extract the code
 
 ###  FUNCTIONAL TREE
 
+![functional tree](https://user-images.githubusercontent.com/47084943/53220213-38b4d180-3618-11e9-86b1-a80a03136c5b.png)
+
 
 ### GLASS BOX REPRESENTATION
 
-![glass box](https://user-images.githubusercontent.com/47109920/52991178-6acbf680-33c0-11e9-8075-6589d0e8da37.png)
 
 ### Morphological Chart
 
