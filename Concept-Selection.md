@@ -12,12 +12,15 @@ PUGH Chart
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
-Accuracy|9
-Speed|8
-Portability|6
-Aesthetics|4
+Accuracy|9|-1|+1|D|+2
+Speed|8|+1|+2|D|+3
+Portability|6|-2|-1|D|+1
+Aesthetics|4|-1|+1|D|+1
++Score||8|29|0|43
+-Score||25|6|0|0
+Total||-17|23|0|43
 
-The best concept selected is design idea 3
+The best concept selected is design idea 4
 
 **DESIGN IDEA NO**|**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**
 -|-|-|-
