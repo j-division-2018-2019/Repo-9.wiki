@@ -57,9 +57,7 @@ Sl.No|Sub system name|
 Energy Interaction|1|0|1
 Data Interaction|1|0|1
 Material Interaction|1|1|1
-Spatial Interaction|0|1|1
-
-Explanation- 
+Spatial Interaction|0|1|1 
 
 
 ### Sub system 2
@@ -71,8 +69,6 @@ Data Interaction|1|0|1
 Material Interaction|1|1|1
 Spatial Interaction|0|0|1
 
-Explanation- 
-
 
 ### Sub system 3
 
@@ -83,7 +79,6 @@ Data Interaction|0|0|0
 Material Interaction|1|1|1
 Spatial Interaction|0|0|0
 
-Explanation- 
 
 
 ### Sub system 4
@@ -94,6 +89,4 @@ Energy Interaction|1|1|1
 Data Interaction|1|1|1
 Material Interaction|0|0|0
 Spatial Interaction|0|0|
-
-Explanation- 
 
