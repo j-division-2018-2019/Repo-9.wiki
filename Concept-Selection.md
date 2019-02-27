@@ -25,19 +25,19 @@ Justifications
 
 Design idea no.|Objective|Score given|
 -|-|-
-1. Accuracy|9|
+1.Accuracy|9|
  |Speed|8
  |Portability|6
  |Aesthetics|4
-2. Accuracy|9|
+2.Accuracy|9|
   |Speed|8
   |Portability|6
   |Aesthetics|4
-3. Accuracy|9|
+3.Accuracy|9|
   |Speed|8
   |Portability|6
   |Aesthetics|4
-4. Accuracy|9|
+4.Accuracy|9|
   |Speed|8
   |Portability|6
   |Aesthetics|4
