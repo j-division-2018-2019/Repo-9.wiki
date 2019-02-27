@@ -88,5 +88,5 @@ Spatial Interaction|0|0|0
 Energy Interaction|1|1|1
 Data Interaction|1|1|1
 Material Interaction|0|0|0
-Spatial Interaction|0|0|
+Spatial Interaction|0|0|0
 
