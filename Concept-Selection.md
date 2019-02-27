@@ -19,14 +19,29 @@ Aesthetics|4
 
 The best concept selected is design idea 3
 
+**DESIGN IDEA NO**|**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**
+-|-|-|-
+1|Accurate|-1|The machine is not that accurate as the linear feeder may fail
+ ||Speed|+1|Speed can be controlled
+ ||portable|-2|The machine is not portable
+ ||Asthetics|-1|The looks of the machine is not as attractive
+2|Accurate|+1|The machine is accurate
+ ||Speed|+2|Speed can be controlled
+ ||portable|-1|The machine is portable but is bit difficult
+ ||Asthetics|+1|The looks of the machine is not as attractive
+4|Accurate|+2|The machine is very accurate
+ ||Speed|+3|Speed can be controlled and is high
+ ||portable|+1|The machine is easily portable
+ ||Asthetics|+1|The looks of the machine attractive and non clumsy 
+
 
 
 Identified sub system list
 
 Sl.No|Sub system name|
 -|-
-1|
-2|
-3|
-4|
+1|Individual feeding
+2|Colour sensing
+3|Size separation 
+4|Indication
 
