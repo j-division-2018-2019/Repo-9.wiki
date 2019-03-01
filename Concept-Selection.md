@@ -1,4 +1,4 @@
-#Assign weightage for the stated objectives
+# Assign weightage for the stated objectives
 
 
 Objectives|Weightage
@@ -8,7 +8,7 @@ Speed|8
 Portability|6
 Aesthetics|4
 
-#PUGH Chart
+# PUGH Chart
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
@@ -43,7 +43,7 @@ Total||-1|28|0|-27
 
 
 
-#Identified sub system list
+# Identified sub system list
 
 Sl.No|Sub system name|
 -|-
