@@ -65,6 +65,10 @@ Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284
 
 * DESIGN 1
 
+![rotatory](https://user-images.githubusercontent.com/47109920/53620826-61d9f100-3c1a-11e9-8ea8-97f1f0597ab7.PNG)
+
+* DESIGN 2
+
 * DESIGN 4
 
 ![centrifugal](https://user-images.githubusercontent.com/47109920/53620691-e11af500-3c19-11e9-88c2-d28445db3a03.jpg)
