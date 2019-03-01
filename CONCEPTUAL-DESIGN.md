@@ -67,13 +67,35 @@ Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284
 
 ![rotatory](https://user-images.githubusercontent.com/47109920/53620826-61d9f100-3c1a-11e9-8ea8-97f1f0597ab7.PNG)
 
+**DESCRIPTION**
+
+Here the single feeding is done by rotatory motion with a spiral type.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+
 * DESIGN 2
 
 ![drum](https://user-images.githubusercontent.com/47109920/53620906-b0878b00-3c1a-11e9-8787-cbacae7b9ca8.PNG)
 
+**DESCRIPTION**
+
+Here the single feeding is done by drum where the drum rotates continuously and by specific mechanism the outlet gives single pearls.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+ 
+
 * DESIGN 3
+
+![vibratory](https://user-images.githubusercontent.com/47109920/53620948-de6ccf80-3c1a-11e9-89e1-089f9e8ce4b7.jpg)
+
+**DESCRIPTION**
+
+Here the single feeding is done by vibratory motion in which  the place or the part of input of the pearls vibrates and the outlet will be single.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+ 
+
 
 * DESIGN 4
 
 ![centrifugal](https://user-images.githubusercontent.com/47109920/53620691-e11af500-3c19-11e9-88c2-d28445db3a03.jpg)
+
+**DESCRIPTION**
+
+Here the single feeding is done by the concept of centrifugal where the bowl continuously moves fast and the pearls move at the edges and single outlet of the pearl is obtained.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+  
 
