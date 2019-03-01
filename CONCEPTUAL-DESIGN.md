@@ -61,3 +61,11 @@ Sorting|![ir](https://user-images.githubusercontent.com/47084943/52912835-fbdd89
 Collecting|![cup](https://user-images.githubusercontent.com/47109920/52899153-a46fe800-319b-11e9-86c4-dc379cbb9e1f.jpg)|![screenshot 7](https://user-images.githubusercontent.com/47084943/52912038-b4053480-3260-11e9-90de-ebf90b3ca596.png)|![cups](https://user-images.githubusercontent.com/47109920/52987840-b62ad880-33b1-11e9-979f-f474610df219.jpg)|![tray](https://user-images.githubusercontent.com/47109920/52991440-94395200-33c1-11e9-9231-0a619a9f8062.jpg)
 Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284-2d525680-3264-11e9-859e-7a62391df473.jpg)|![buzzer](https://user-images.githubusercontent.com/47084943/52912767-ee73cf00-326a-11e9-9e76-3ce2b135db9e.jpg)|![led](https://user-images.githubusercontent.com/47084943/52912820-b4ef9380-326b-11e9-8061-39af60172139.jpg)|![sen](https://user-images.githubusercontent.com/47084943/52950973-7d4d1e00-3335-11e9-985e-b877580f75c8.jpg)
 
+# DESIGN SKETCHES
+
+* DESIGN 1
+
+* DESIGN 4
+
+![centrifugal](https://user-images.githubusercontent.com/47109920/53620691-e11af500-3c19-11e9-88c2-d28445db3a03.jpg)
+
