@@ -28,14 +28,14 @@ Total||-1|28|0|-27
  ||Speed|-1|Speed can be controlled
  ||portable|-1|The machine is not portable
  ||Asthetics|+1|The looks of the machine is comparatively  attractive
-2|Accurate|0|Datum
- ||Speed|0|Datum
- ||portable|0|Datum
- ||Asthetics|0|Datum
-3|Accurate|+2|The machine is very accurate
+2|Accurate|+2|The machine is very accurate
  ||Speed|+1|Speed can be controlled and is high
  ||portable|-1|The machine is easily portable
  ||Asthetics|+2|The looks of the machine attractive and non clumsy 
+3|Accurate|0|Datum
+ ||Speed|0|Datum
+ ||portable|0|Datum
+ ||Asthetics|0|Datum
 4|Accurate|-1|The machine is accurate
  ||Speed|-1|Speed can be controlled very accurately
  ||portable|-1|The machine is portable but is bit difficult
