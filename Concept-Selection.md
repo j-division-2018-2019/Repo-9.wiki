@@ -20,7 +20,7 @@ Aesthetics|4|+1|+2|D|-1
 -Score||-14|-6|0|-27
 Total||-1|28|0|-27
 
-The best concept selected is design idea 4
+The best concept selected is design idea 2(drum feeder)
 
 **DESIGN IDEA NO**|**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**
 -|-|-|-
@@ -28,7 +28,7 @@ The best concept selected is design idea 4
  ||Speed|-1|Speed can be controlled
  ||portable|-1|The machine is not portable
  ||Asthetics|+1|The looks of the machine is comparatively  attractive
-2|Accurate|+2|The machine is very accurate
+3|Accurate|+2|The machine is very accurate
  ||Speed|+1|Speed can be controlled and is high
  ||portable|-1|The machine is easily portable
  ||Asthetics|+2|The looks of the machine attractive and non clumsy 
