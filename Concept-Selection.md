@@ -12,30 +12,30 @@ PUGH Chart
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
-Accuracy|9|-1|+1|D|+2
-Speed|8|+1|+2|D|+3
-Portability|6|-2|-1|D|+1
-Aesthetics|4|-1|+1|D|+1
-+Score||8|29|0|43
--Score||25|6|0|0
-Total||-17|23|0|43
+Accuracy|9|+1|+2|D|-1
+Speed|8|-1|+1|D|-1
+Portability|6|-1|-1|D|-1
+Aesthetics|4|+1|+2|D|-1
++Score||13|34|0|0
+-Score||-14|-6|0|-27
+Total||-1|28|0|-27
 
 The best concept selected is design idea 4
 
 **DESIGN IDEA NO**|**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**
 -|-|-|-
-1|Accurate|-1|The machine is not that accurate as the linear feeder may fail
- ||Speed|+1|Speed can be controlled
- ||portable|-2|The machine is not portable
- ||Asthetics|-1|The looks of the machine is not as attractive
-2|Accurate|+1|The machine is accurate
- ||Speed|+2|Speed can be controlled
+1|Accurate|+1|The machine is  accurate as compared to datum
+ ||Speed|-1|Speed can be controlled
+ ||portable|-1|The machine is not portable
+ ||Asthetics|+1|The looks of the machine is comparatively  attractive
+2|Accurate|+2|The machine is very accurate
+ ||Speed|+1|Speed can be controlled and is high
+ ||portable|-1|The machine is easily portable
+ ||Asthetics|+2|The looks of the machine attractive and non clumsy 
+4|Accurate|-1|The machine is accurate
+ ||Speed|-1|Speed can be controlled very accurately
  ||portable|-1|The machine is portable but is bit difficult
- ||Asthetics|+1|The looks of the machine is not as attractive
-4|Accurate|+2|The machine is very accurate
- ||Speed|+3|Speed can be controlled and is high
- ||portable|+1|The machine is easily portable
- ||Asthetics|+1|The looks of the machine attractive and non clumsy 
+ ||Asthetics|-1|The looks of the machine is comparatively attractive
 
 
 
