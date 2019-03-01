@@ -1,4 +1,4 @@
-Assign weightage for the stated objectives
+#Assign weightage for the stated objectives
 
 
 Objectives|Weightage
@@ -8,7 +8,7 @@ Speed|8
 Portability|6
 Aesthetics|4
 
-PUGH Chart
+#PUGH Chart
 
 Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
@@ -20,7 +20,7 @@ Aesthetics|4|+1|+2|D|-1
 -Score||-14|-6|0|-27
 Total||-1|28|0|-27
 
-The best concept selected is design idea 2(drum feeder)
+**The best concept selected is design idea 2(drum feeder)**
 
 **DESIGN IDEA NO**|**OBJECTIVES**|**SCORE GIVEN**|**JUSTIFICATION**
 -|-|-|-
@@ -28,6 +28,10 @@ The best concept selected is design idea 2(drum feeder)
  ||Speed|-1|Speed can be controlled
  ||portable|-1|The machine is not portable
  ||Asthetics|+1|The looks of the machine is comparatively  attractive
+2|Accurate|0|Datum
+ ||Speed|0|Datum
+ ||portable|0|Datum
+ ||Asthetics|0|Datum
 3|Accurate|+2|The machine is very accurate
  ||Speed|+1|Speed can be controlled and is high
  ||portable|-1|The machine is easily portable
@@ -39,7 +43,7 @@ The best concept selected is design idea 2(drum feeder)
 
 
 
-Identified sub system list
+#Identified sub system list
 
 Sl.No|Sub system name|
 -|-
@@ -49,6 +53,15 @@ Sl.No|Sub system name|
 4|Indication
 
 ## Interaction Details
+
+**Material Interaction** : Solids,Liquids and Gases that flow from one subsystem to next.
+
+**Energy Interaction** : Energies that must be transmitted or shielded between sub systems.
+
+**Data Interaction** : Signals(tactile,acoustics,electrical,visual,etc.)that must be processed from one sub system to the next.
+
+**Spatial Interaction** : Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub systems
+
 
 ### Sub system 1
 
