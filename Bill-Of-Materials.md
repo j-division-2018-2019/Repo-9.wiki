@@ -7,3 +7,4 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 5|Micro controller|Arduino UNO||1|-
 6|RGB sensor|-|Forward voltage|1|-
 7|Nuts and bolts|Stainless steel|-||Connecting the parts 
+8|Gears||Tough,high strength|2|To move the pearls|
