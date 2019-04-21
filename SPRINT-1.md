@@ -5,3 +5,6 @@ The sprint 1 of our project 'SORTING MACHINE' consists of the drum mechanism,in 
 **Circuit Diagram**
 
 ![Screenshot (12)](https://user-images.githubusercontent.com/47084943/56466167-08907180-63c2-11e9-9aa8-a5170c626f66.png)
+
+**Flow chart**
+
