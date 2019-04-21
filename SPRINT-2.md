@@ -5,3 +5,11 @@ The sprint 2 consists of the single feed , where the single pearl is taken in th
 **Circuit Diagram**
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/47084943/56471340-21bb1180-6406-11e9-98a1-0f4ca9a97b86.png)
+
+**Bill of Materials**
+
+Sl.No|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+-|-|-|-|-|-
+1|Single feed|Acrylic sheet|4 mm of acrylic sheet x 5 cm of diameter|3|Cutting
+2|Foam board|3 mm of foam board|5 cm x 4 cm|2|Cutting
+3|Foam board|3 mm of foam board|5 cm x 7 cm|1|Cutting
