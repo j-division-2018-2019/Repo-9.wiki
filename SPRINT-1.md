@@ -8,3 +8,4 @@ The sprint 1 of our project 'SORTING MACHINE' consists of the drum mechanism,in 
 
 **Flow chart**
 
+![Screenshot (13)](https://user-images.githubusercontent.com/47084943/56466532-5314ec80-63c8-11e9-9b09-420d4720b64f.png)
