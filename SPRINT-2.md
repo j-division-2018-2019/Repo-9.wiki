@@ -4,3 +4,4 @@ The sprint 2 consists of the single feed , where the single pearl is taken in th
 
 **Circuit Diagram**
 
+![Screenshot (14)](https://user-images.githubusercontent.com/47084943/56471340-21bb1180-6406-11e9-98a1-0f4ca9a97b86.png)
