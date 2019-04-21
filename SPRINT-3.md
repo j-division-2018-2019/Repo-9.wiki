@@ -8,3 +8,11 @@ In Sprint 3 the pearls are separated according to the size.the pearls are of two
 **Circuit Diagram**
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/47084943/56472635-b8db9580-6415-11e9-90cc-7f3cd83ec4d5.png)
+
+**Bill of Materials**
+
+Sl.No|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+-|-|-|-|-|-
+1|Toy servo|-| rotates from 0 to 180 degrees|1|-
+2|path|Acrylic Sheet|3 mm|10 cm|1|Cutting
+3|Bowls|Plastic material|-|-|4|-
