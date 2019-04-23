@@ -1,9 +1,8 @@
-# Virtual Implementation
+**Sub System 1 name:** SINGLE FEED
 
+**Fabrication Plan**
 
-**Description**
-
-The sprint 2 consists of the single feed , where the single pearl is taken in the single feed and with the help of servo motor it is rotated to 90 degrees and the color is detected with the help of RGB sensor and then after sensing the color of the pearl,the servo motor rotates to next 90 degrees.The pearl is let to the other path.The sorting is done based on two colors red and green.
+In sprint two,the pearls are fed out of the drum one by one ,and the single feed is made from acrylic sheet of diameter 5 cm,which takes the single pearl in the hole made on the single feed,with the the help of servo motor,the single feed is turned to 90 degrees.The RGB sensor senses the color of the pearl, and after that it is turned to next 90 degrees, the pearl is let out of the single feed and further process is continued. 
 
 **Circuit Diagram**
 
