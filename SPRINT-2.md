@@ -17,3 +17,7 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 3|Foam board|3 mm of foam board|5 cm x 7 cm|1|Cutting
 4|Toy servo|-|rotates 0 to 180 degrees |1|-
 5|RGB sensor|-|used for sensing the colors|1|-
+
+**3D MODEL**
+
+![Screenshot (17)](https://user-images.githubusercontent.com/47084943/56862193-1499a780-695d-11e9-8ef1-2caef0cc769f.png)
