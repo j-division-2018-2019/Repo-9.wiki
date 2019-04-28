@@ -25,3 +25,7 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 6|Nuts|Metal|M3 (10 mm + 20 mm)|3+2|-
 7|Bolts|Metal|M3|5|-
 8|L bend|Metal|-|2|-
+
+**3D MODEL**
+
+![Screenshot (16)](https://user-images.githubusercontent.com/47084943/56862086-039c6680-695c-11e9-8ecc-0e6784b3010a.png)
