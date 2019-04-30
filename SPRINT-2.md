@@ -21,3 +21,7 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 **3D MODEL**
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/47084943/56862193-1499a780-695d-11e9-8ef1-2caef0cc769f.png)
+
+**FLOW CHART**
+
+![sprint2](https://user-images.githubusercontent.com/47118016/56939916-e2d53c00-6b28-11e9-8a24-cab7194f1429.png)
