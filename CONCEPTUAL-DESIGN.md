@@ -36,7 +36,6 @@ User interference|System behavior
 Enter the code for sorting process|Extract the code
 ||Sorts and places the pearls in compartments based on both size and color
 ||Count the sorted pearls
-||Notify the user with a buzzer.
 
 
 ###  FUNCTIONAL TREE
@@ -69,7 +68,7 @@ Indication|![digial](https://user-images.githubusercontent.com/47084943/52912284
 
 **DESCRIPTION**
 
-Here the single feeding is done by rotatory motion with a spiral type.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+Here the single feeding is done by rotatory motion with a spiral type. Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour. Further we place a pathway with small holes through which small pearls get separated and get collected in separate tub.  
 
 * DESIGN 2
 
@@ -77,7 +76,7 @@ Here the single feeding is done by rotatory motion with a spiral type.Further th
 
 **DESCRIPTION**
 
-Here the single feeding is done by drum where the drum rotates continuously and by specific mechanism the outlet gives single pearls.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+Here the single feeding is done by drum where the drum rotates continuously and by specific mechanism the outlet gives single pearls. Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour. Further we place a pathway with small holes through which small pearls get separated and get collected in separate tub.  
  
 
 * DESIGN 3
@@ -86,7 +85,7 @@ Here the single feeding is done by drum where the drum rotates continuously and 
 
 **DESCRIPTION**
 
-Here the single feeding is done by vibratory motion in which  the place or the part of input of the pearls vibrates and the outlet will be single.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+Here the single feeding is done by vibratory motion in which  the place or the part of input of the pearls vibrates and the outlet will be single.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a pathway with small holes through which small pearls get separated and get collected in separate tub.  
  
 
 
@@ -96,6 +95,6 @@ Here the single feeding is done by vibratory motion in which  the place or the p
 
 **DESCRIPTION**
 
-Here the single feeding is done by the concept of centrifugal where the bowl continuously moves fast and the pearls move at the edges and single outlet of the pearl is obtained.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a conveyor with small holes through which small pearls get separated and get collected in separate tub.  
+Here the single feeding is done by the concept of centrifugal where the bowl continuously moves fast and the pearls move at the edges and single outlet of the pearl is obtained.Further the colour of the pearl is sensed by the colour sensor and the barrier separates the pearl according to the colour.Further we place a pathway with small holes through which small pearls get separated and get collected in separate tub.  
   
 
