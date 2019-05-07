@@ -7,5 +7,9 @@
 **CIRCUIT DIAGRAM OF ENTIRE SUBSYSTEM**
 
 
+![Screenshot (19)](https://user-images.githubusercontent.com/47084943/57309010-29ccaf80-709c-11e9-9340-8a173888864a.png)
+
+
+
 **BILL OF MATERIALS OF ENTIRE SYSTEM**
  
