@@ -25,6 +25,11 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 
 ![Screenshot (16)](https://user-images.githubusercontent.com/47084943/56862086-039c6680-695c-11e9-8ecc-0e6784b3010a.png)
 
+**PHYSICAL MODEL**
+
+![IMG_20190507_114108](https://user-images.githubusercontent.com/47084943/57318809-06136480-70b0-11e9-8e9a-adc917940d1b.jpg)
+
+
 ## SUB SYSTEM 2
 
 **Circuit Diagram**
@@ -49,6 +54,11 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 
 ![sprint2](https://user-images.githubusercontent.com/47118016/56939916-e2d53c00-6b28-11e9-8a24-cab7194f1429.png)
 
+**PHYSICAL MODEL**
+
+![IMG_20190507_114120](https://user-images.githubusercontent.com/47084943/57318821-09a6eb80-70b0-11e9-9792-0bc31a84d0fe.jpg)
+
+
 ## SUB SYSTEM 3
 
 **Circuit Diagram**
@@ -66,3 +76,9 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 **FLOW CHART**
 
 ![sprint3](https://user-images.githubusercontent.com/47118016/56939967-334c9980-6b29-11e9-8007-3860323b9fdd.png)
+
+**PHYSICAL MODEL**
+
+
+![IMG_20190507_114128](https://user-images.githubusercontent.com/47084943/57318829-0f043600-70b0-11e9-89ac-00be1be398ef.jpg)
+
