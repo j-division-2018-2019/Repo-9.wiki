@@ -23,10 +23,13 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 6|Nuts|Metal|M3 (10 mm + 20 mm)|3+2|-
 7|Bolts|Metal|M3|5|-
 8|L bend|Metal|-|2|-
-1|Single feed|Acrylic sheet|4 mm of acrylic sheet x 5 cm of diameter|3|Cutting
-2|Foam board|3 mm of foam board|5 cm x 4 cm|2|Cutting
-3|Foam board|3 mm of foam board|5 cm x 7 cm|1|Cutting
-4|Toy servo|-|rotates 0 to 180 degrees |1|-
-5|RGB sensor|-|used for sensing the colors|1|-
+9|Single feed|Acrylic sheet|4 mm of acrylic sheet x 5 cm of diameter|3|Cutting
+10|Foam board|3 mm of foam board|5 cm x 4 cm|2|Cutting
+11|Foam board|3 mm of foam board|5 cm x 7 cm|1|Cutting
+12|Toy servo|-|rotates 0 to 180 degrees |2|-
+13|RGB sensor|-|used for sensing the colors|1|-
+14|path|Acrylic Sheet|3 mm|10 cm|1|Cutting
+15|Bowls|Plastic material|-|-|4|-
+
 
  
