@@ -24,3 +24,27 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 **3D MODEL**
 
 ![Screenshot (16)](https://user-images.githubusercontent.com/47084943/56862086-039c6680-695c-11e9-8ecc-0e6784b3010a.png)
+
+## SUB SYSTEM 2
+
+**Circuit Diagram**
+
+![Screenshot (14)](https://user-images.githubusercontent.com/47084943/56471340-21bb1180-6406-11e9-98a1-0f4ca9a97b86.png)
+
+**Bill of Materials**
+
+Sl.No|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+-|-|-|-|-|-
+1|Single feed|Acrylic sheet|4 mm of acrylic sheet x 5 cm of diameter|3|Cutting
+2|Foam board|3 mm of foam board|5 cm x 4 cm|2|Cutting
+3|Foam board|3 mm of foam board|5 cm x 7 cm|1|Cutting
+4|Toy servo|-|rotates 0 to 180 degrees |1|-
+5|RGB sensor|-|used for sensing the colors|1|-
+
+**3D MODEL**
+
+![Screenshot (17)](https://user-images.githubusercontent.com/47084943/56862193-1499a780-695d-11e9-8ef1-2caef0cc769f.png)
+
+**FLOW CHART**
+
+![sprint2](https://user-images.githubusercontent.com/47118016/56939916-e2d53c00-6b28-11e9-8a24-cab7194f1429.png)
