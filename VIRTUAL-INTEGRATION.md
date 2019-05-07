@@ -1,5 +1,8 @@
 **IMAGE OF ASSEMBLY OF ENTIRE SYSTEM**
 
+![IMG_20190507_121216](https://user-images.githubusercontent.com/47084943/57318500-563df700-70af-11e9-9dfd-6766067df95b.jpg)
+
+
 **FLOW CHART  OF ENTIRE SUB SYSTEM**
 
 ![fc](https://user-images.githubusercontent.com/47112025/54579405-97bff900-49c0-11e9-8664-135d829e48d8.jpg)
