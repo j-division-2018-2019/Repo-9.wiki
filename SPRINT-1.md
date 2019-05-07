@@ -10,7 +10,7 @@ The sprint 1 of our project 'SORTING MACHINE' consists of the drum mechanism,in 
 **Interaction of sub system 1 with other two sub systems**
 
 ||Sub system 2|Sub System 3|
--|-|-|-
+-|-|-
 Energy Interaction|1|0
 Data Interaction|0|0
 Material Interaction|1|1
