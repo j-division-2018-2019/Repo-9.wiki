@@ -77,6 +77,11 @@ Sl.No|Part name|Material with which the part is made up of|Description about the
 
 ![sprint3](https://user-images.githubusercontent.com/47118016/56939967-334c9980-6b29-11e9-8007-3860323b9fdd.png)
 
+**3D MODEL**
+
+![Screenshot (20)](https://user-images.githubusercontent.com/47084943/57319785-3e1ba700-70b2-11e9-95bf-e56e626d70af.png)
+
+
 **PHYSICAL MODEL**
 
 
