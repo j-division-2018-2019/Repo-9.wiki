@@ -1,4 +1,4 @@
-**Sub System 1 name:** SINGLE FEED
+**NAME OF SUB SYSTEM 2:** SINGLE FEED
 
 **Fabrication Plan**
 
@@ -20,4 +20,4 @@ Spatial Interaction|0|0
 FUNCTION|INPUT|WORKING|REQUIRED OUTPUT|STATUS|
 -|-|-|-|-
 motion of servo|servo angle|the servo takes the pearl rotates to 90 degree in 1 sec and senses the color waits for 2 sec then turns in 1 sec|time lapse |working
-sensing color|rgb sensor senses the color|ends the command to servo to change the path|should change the path|working
+sensing color|RGB sensor senses the color|ends the command to servo to change the path|should change the path|working
