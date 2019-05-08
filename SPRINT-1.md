@@ -1,5 +1,3 @@
-# Virtual Implementation
-
 
 **FABRICATION PLAN**
 
