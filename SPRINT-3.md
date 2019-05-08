@@ -20,4 +20,4 @@ Spatial Interaction|0|
 
 FUNCTION|INPUT|WORKING|REQUIRED OUTPUT|STATUS|
 -|-|-|-|-
-servo motion|signals from rgb sensor|it should change the path|working
+servo motion|signals from rgb sensor|it should change the path|move the angle from 0 to 65 degree|working
